@@ -65,6 +65,11 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
     words_all = render.transcribe(src, ccfg.get("whisper_model", "base.en"))
     words = [{"w": w["w"], "s": w["s"] - start, "e": w["e"] - start}
              for w in words_all if w["s"] >= start and w["e"] <= end]
+    if len(words) < 5:
+        # Silent or unclear clips do badly without captions; skip them.
+        log(f"  skip {cand['moment_id']}: no clear speech for captions")
+        state.setdefault("used_moments", []).append(cand["moment_id"])
+        return None
     streamer = campaign.get("streamer") or cand["source"].split(":", 1)[-1]
     hook = pick_hook(cfg, state, streamer)
     caption = build_caption(cfg, campaign, hook, render.transcript_text(words), cand.get("title", ""))

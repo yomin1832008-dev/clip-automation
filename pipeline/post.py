@@ -78,15 +78,18 @@ def pick_music(cfg: dict, state: dict, seconds: float) -> dict | None:
             r = requests.get(f"{GRAPH}/ig_audio", params=params, timeout=30)
             if r.status_code == 200:
                 items = r.json().get("data", [])
+                log(f"audio search '{q}': {len(items)} tracks")
             else:
                 log(f"audio search HTTP {r.status_code}: {r.text[:200]}")
         except Exception as e:  # noqa: BLE001
             log(f"audio search failed: {e}")
         for a in items:
             aid = str(a.get("audio_id") or a.get("id") or "")
-            if aid and aid not in recent and int(a.get("duration_in_ms") or 0) >= seconds * 1000:
+            dur = int(a.get("duration_in_ms") or 0)
+            if aid and aid not in recent and (dur == 0 or dur >= seconds * 1000):
                 return {"audio_id": aid, "title": a.get("title", ""),
                         "artist": a.get("display_artist", "")}
+    log("no licensed track found; posting without music")
     return None
 
 
