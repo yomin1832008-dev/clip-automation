@@ -1,5 +1,5 @@
 {
-  "hook_index": 3,
+  "hook_index": 5,
   "paused": false,
   "posts": [
     {
@@ -175,6 +175,36 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/SweetRoughDumplingsStoneLightning-Z93qg9UZV3T6MqEn",
       "teaser": true
+    },
+    {
+      "ai_text": false,
+      "campaign": "yugi-3000-pool",
+      "caption": "Yugi actually said this live\n\n\u201cwhere we're at now you know what I mean what's going on hello real hey I don't know like...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "",
+      "cover": "yugi-3000-pool-20261206-191849.jpg",
+      "created": "2026-12-06T19:19:16.245482+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-191849.mp4",
+      "hook": "Yugi actually said this live",
+      "moment_id": "twitch-clip:2569242175",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SassySourAniseDancingBanana--u0H6ywtSTWPlkQV",
+      "teaser": true
+    },
+    {
+      "ai_text": false,
+      "campaign": "yugi-3000-pool",
+      "caption": "Nobody was ready for this\n\n\u201cmy house. All right. I'm only going to try one more push at the door. I'm going to tell...\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "",
+      "cover": "yugi-3000-pool-20261206-192159.jpg",
+      "created": "2026-12-06T19:22:29.626662+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-192159.mp4",
+      "hook": "Nobody was ready for this",
+      "moment_id": "twitch-clip:1249261124",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/AbnegatePricklyGoshawkRaccAttack-rAIle1axS6eJlk1U",
+      "teaser": true
     }
   ],
   "used_moments": [
@@ -202,6 +232,8 @@
     "twitch-clip:3674872930",
     "twitch-clip:174406327",
     "twitch-clip:1980277899",
-    "twitch-clip:3265332353"
+    "twitch-clip:3265332353",
+    "twitch-clip:1471672374",
+    "twitch-clip:2581661368"
   ]
 }
