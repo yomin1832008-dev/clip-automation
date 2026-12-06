@@ -1,5 +1,5 @@
 {
-  "hook_index": 7,
+  "hook_index": 1,
   "paused": false,
   "posts": [],
   "previews": [
@@ -90,32 +90,48 @@
       "mode": "dry_run",
       "moment_id": "twitch-clip:3774100182",
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165852.mp4"
+    },
+    {
+      "at": "2026-12-06T17:09:19.651306+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-170631.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:3649285531",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-170631.mp4"
+    },
+    {
+      "at": "2026-12-06T17:09:24.858432+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-170748.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:460148010",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-170748.mp4"
     }
   ],
   "stock": [
     {
       "campaign": "yugi-3000-pool",
-      "caption": "This is why people watch Yugi\n\n\u201cOh my god, Japan. I could do that. I could talk about the story. I could be a model. In...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-170631.jpg",
-      "created": "2026-12-06T17:07:41.728037+00:00",
-      "duration": 56.51,
-      "file": "yugi-3000-pool-20261206-170631.mp4",
-      "hook": "This is why people watch Yugi",
-      "moment_id": "twitch-clip:3649285531",
+      "caption": "Yugi went too far\n\n\u201cwhy the hell do we have Tariq with an ascendant? Whoa Is this is this lays? Oh my god. No...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-170934.jpg",
+      "created": "2026-12-06T17:09:59.271729+00:00",
+      "duration": 28.0,
+      "file": "yugi-3000-pool-20261206-170934.mp4",
+      "hook": "Yugi went too far",
+      "moment_id": "twitch-clip:4047253319",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/EncouragingFitTomatoJebaited-TPpWGO-mreL4uWVl"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/TolerantPuzzledRatBabyRage-xK9px4SknS8c_cge"
     },
     {
       "campaign": "yugi-3000-pool",
-      "caption": "The ending got me\n\n\u201cinternet yeah the internet on your end it's cutting in and out a little so some of your...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-170748.jpg",
-      "created": "2026-12-06T17:08:22.627461+00:00",
-      "duration": 29.02,
-      "file": "yugi-3000-pool-20261206-170748.mp4",
-      "hook": "The ending got me",
-      "moment_id": "twitch-clip:460148010",
+      "caption": "Yugi did NOT expect this\n\n\u201cOkay, I know what to go. Okay. Okay. What the fuck I thought you know fucks in brown my...\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-171008.jpg",
+      "created": "2026-12-06T17:10:36.691906+00:00",
+      "duration": 28.0,
+      "file": "yugi-3000-pool-20261206-171008.mp4",
+      "hook": "Yugi did NOT expect this",
+      "moment_id": "twitch-clip:174406327",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/AverageMuddyWatercressHotPokket-Wiugc6KPHBKf1ezo"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/PrettiestCarefulCockroachDoubleRainbow-UHW3ANuFGkdVME9Q"
     }
   ],
   "used_moments": [
@@ -130,6 +146,11 @@
     "twitch-clip:208205576",
     "twitch-clip:2398032117",
     "twitch-clip:3037980909",
-    "twitch-clip:3774100182"
+    "twitch-clip:3774100182",
+    "twitch-clip:3649285531",
+    "twitch-clip:460148010",
+    "twitch-clip:2568692001",
+    "twitch-clip:2094388317",
+    "twitch-clip:2483958729"
   ]
 }
