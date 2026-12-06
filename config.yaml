@@ -23,7 +23,7 @@ max_clips_per_run: 2
 
 # Clip shape.
 clip:
-  min_seconds: 12
+  min_seconds: 18
   max_seconds: 45
   payoff_at_seconds: 11      # loudest moment lands about here
   whisper_model: base.en     # tiny.en is faster, base.en is more accurate

@@ -120,7 +120,8 @@ def render(src: Path, out: Path, start: float, end: float, words: list[dict],
         f"[0:v]split=2[a][b];"
         f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
         f"boxblur=24:2,eq=brightness=-0.08[bg];"
-        f"[b]scale={W}:-2[fg];"
+        f"[b]scale=w='if(gt(a,{W}/760),-2,{W})':h='if(gt(a,{W}/760),760,-2)',"
+        f"crop='min(iw,{W})':'min(ih,1700)'[fg];"
         f"[bg][fg]overlay=(W-w)/2:(H-h)/2-80,"
         f"subtitles='{ass_arg}',fps=30,format=yuv420p[v]"
     )

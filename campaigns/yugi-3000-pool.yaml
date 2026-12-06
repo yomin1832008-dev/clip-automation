@@ -13,7 +13,7 @@ streamer: Yugi
 required_hashtags: ["#Yugi2x"]
 required_mentions: []
 required_text: ""
-min_seconds: 12
+min_seconds: 18
 max_seconds: 45
 # Rules to respect (Reach): Yugi must be the main focus; no negative portrayal,
 # no rage-bait or drama framing, no logos, no AI-generated video, English
