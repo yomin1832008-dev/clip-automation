@@ -29,7 +29,8 @@ jobs:
       - name: Refresh views
         run: python -m pipeline.stats
       - name: Save
-        run: bash scripts/commit_state.sh "stats: refresh views [skip ci]"
+        run: |
+          bash scripts/commit_state.sh "stats: refresh views [skip ci]"
       - name: Alert on failure
         if: failure()
         run: bash scripts/alert.sh fail "The stats run failed"

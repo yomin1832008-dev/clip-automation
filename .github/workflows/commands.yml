@@ -34,4 +34,5 @@ jobs:
       - name: Handle command
         run: python -m pipeline.commands
       - name: Save
-        run: bash scripts/commit_state.sh "command from issue #${ISSUE_NUMBER} [skip ci]"
+        run: |
+          bash scripts/commit_state.sh "command from issue #${ISSUE_NUMBER} [skip ci]"
