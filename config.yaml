@@ -27,8 +27,18 @@ max_clips_per_run: 2
 clip:
   min_seconds: 28
   max_seconds: 60
-  payoff_at_seconds: 11      # loudest moment lands about here
+  payoff_at_seconds: 3       # clip starts ~3 s before the loudest moment
+  teaser_seconds: 1.2        # reel opens with 1.2 s of the payoff itself
+  min_face_share: 0.006      # skip clips where the biggest face is under 0.6% of the frame
   whisper_model: base.en     # tiny.en is faster, base.en is more accurate
+
+# AI-written hook, context line and caption line for each clip, from its transcript.
+# Needs the GEMINI_API_KEY (free tier) or ANTHROPIC_API_KEY secret; without one the
+# rotating hook list below is used.
+ai:
+  enabled: true
+  gemini_model: gemini-2.5-flash
+  claude_model: claude-haiku-5-5
 
 # Background music: a trending track Instagram licenses for API posts
 # (Instagram Audio API), mixed low under the stream audio. Never baked-in

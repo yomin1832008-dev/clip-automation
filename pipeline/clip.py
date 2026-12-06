@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import render, sources
+from . import ai, faces, render, sources
 from .captions import build_caption, check_clip, pick_hook
 from .common import (STOCK_RELEASE, WORK, campaign_is_live, load_campaigns,
                      load_config, load_state, log, release_assets, release_delete_asset,
@@ -38,6 +38,7 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
         peak = sources.loudest_points(curve, 0.5, 1, 9999)[0]
         win = sources.choose_window(dur, peak, min_s, max_s, payoff)
         moment_id = cand["moment_id"]
+        peak_t = peak
     else:
         audio = sources.download_audio(cand["url"], workdir)
         curve = sources.loudness_curve(audio)
@@ -52,6 +53,7 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
             dur = render.probe_duration(src)
             win = sources.choose_window(dur, p - a, min_s, max_s, payoff)
             moment_id = mid
+            peak_t = p - a
             break
         if not moment_id:
             return None
@@ -62,6 +64,16 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
         return None
     start, end = win
 
+    # Skip clips where nobody is clearly on screen (scoreboards, menus, tiny facecams).
+    min_face = float(ccfg.get("min_face_share", 0) or 0)
+    if min_face:
+        share = faces.largest_face_share(
+            src, [peak_t - 2, peak_t, peak_t + 2, start + 1, (start + end) / 2])
+        if share is not None and share < min_face:
+            log(f"  skip {moment_id}: face too small on screen ({share:.2%})")
+            state.setdefault("used_moments", []).append(moment_id)
+            return None
+
     words_all = render.transcribe(src, ccfg.get("whisper_model", "base.en"))
     words = [{"w": w["w"], "s": w["s"] - start, "e": w["e"] - start}
              for w in words_all if w["s"] >= start and w["e"] <= end]
@@ -71,19 +83,35 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
         state.setdefault("used_moments", []).append(cand["moment_id"])
         return None
     streamer = campaign.get("streamer") or cand["source"].split(":", 1)[-1]
-    hook = pick_hook(cfg, state, streamer)
-    caption = build_caption(cfg, campaign, hook, render.transcript_text(words), cand.get("title", ""))
+    text = render.transcript_text(words)
+    written = ai.write_text(cfg, streamer, text, cand.get("title", ""))
+    if written:
+        hook, context = written["hook"], written["context"]
+        caption = build_caption(cfg, campaign, hook, written.get("caption_line") or text,
+                                cand.get("title", ""), quote=not written.get("caption_line"))
+    else:
+        hook, context = pick_hook(cfg, state, streamer), ""
+        caption = build_caption(cfg, campaign, hook, text, cand.get("title", ""))
+
+    # Open on the payoff: ~1 s teaser of the peak, then the clip from just before it.
+    tlen = float(ccfg.get("teaser_seconds", 1.2) or 0)
+    teaser = None
+    if tlen and peak_t - start >= 2.5:
+        ts = max(0.0, peak_t - 0.4)
+        teaser = (ts, min(end, ts + tlen))
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     out = workdir / f"{campaign['slug']}-{stamp}.mp4"
-    render.render(src, out, start, end, words, hook)
-    cover = render.make_cover(out, out.with_suffix(".jpg"),
-                              min(payoff, max(0.0, end - start - 1)), hook)
+    render.render(src, out, start, end, words, hook, teaser=teaser, context=context)
+    tdur = (teaser[1] - teaser[0]) if teaser else 0.0
+    cover = render.make_cover(out, out.with_suffix(".jpg"), tdur + max(0.0, peak_t - start),
+                              hook)
 
     item = {
         "moment_id": moment_id, "campaign": campaign["slug"], "file": out.name,
         "cover": cover.name,
-        "caption": caption, "hook": hook, "duration": round(end - start, 2),
+        "caption": caption, "hook": hook, "context": context, "ai_text": bool(written),
+        "teaser": bool(teaser), "duration": round(end - start + tdur, 2),
         "source": cand["source"], "source_url": cand["url"],
         "created": datetime.now(timezone.utc).isoformat(),
     }

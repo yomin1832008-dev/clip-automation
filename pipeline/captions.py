@@ -22,12 +22,16 @@ def _snippet(text: str, limit: int = 90) -> str:
     return cut + "..."
 
 
-def build_caption(cfg: dict, campaign: dict, hook: str, transcript: str, title: str) -> str:
+def build_caption(cfg: dict, campaign: dict, hook: str, transcript: str, title: str,
+                  quote: bool = True) -> str:
     streamer = campaign.get("streamer") or ""
     lines = [hook]
-    quote = _snippet(transcript) or _snippet(title)
     if quote:
-        lines += ["", f"“{quote}”"]
+        q = _snippet(transcript) or _snippet(title)
+        if q:
+            lines += ["", f"“{q}”"]
+    elif transcript:
+        lines += ["", transcript.strip()]
     ctas = cfg.get("ctas") or []
     if ctas:
         lines += ["", ctas[abs(hash(hook + (transcript or "")[:20])) % len(ctas)]]

@@ -171,3 +171,11 @@ def test_lessons():
     out = " ".join(lessons(posts))
     assert "`A` averages 1,000" in out and "Retention" in out
     assert "Not enough data" in " ".join(lessons(posts[:2]))
+
+
+def test_ai_parse():
+    from pipeline.ai import _parse
+    d = _parse('```json\n{"hook": "He bet his CARAVAN on one flip 😭 now", '
+               '"context": "Yugi gambles his whole caravan in Rust", "caption_line": "No way."}\n```')
+    assert d["hook"] == "He bet his CARAVAN on one flip" and "😭" not in d["hook"]
+    assert _parse("no json") is None
