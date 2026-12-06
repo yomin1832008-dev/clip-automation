@@ -37,6 +37,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:174406327",
       "permalink": "https://www.instagram.com/reel/DgnjO4BP-o5/"
+    },
+    {
+      "at": "2026-12-06T20:01:26.937513+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 30.01,
+      "file": "yugi-3000-pool-20261206-192524.mp4",
+      "hook": "Yugi wants Joe in his fight corner",
+      "hour_local": 1,
+      "media_id": "17925406515510409",
+      "mode": "auto",
+      "moment_id": "twitch-clip:852839915",
+      "permalink": "https://www.instagram.com/reel/Dgnqjoexlx6/"
     }
   ],
   "previews": [
@@ -149,17 +161,17 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "Yugi wants Joe in his fight corner\n\nYugi lets Joe know that he really wants him in his corner.\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi talks to Joe while streaming from a warehouse",
-      "cover": "yugi-3000-pool-20261206-192524.jpg",
-      "created": "2026-12-06T19:25:56.553628+00:00",
-      "duration": 30.01,
-      "file": "yugi-3000-pool-20261206-192524.mp4",
-      "hook": "Yugi wants Joe in his fight corner",
-      "moment_id": "twitch-clip:852839915",
+      "caption": "His Streamer Awards outfit cost $4,000\n\nYugi reveals how much money he spent on his Streamer Awards outfit.\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi talks about his expensive Streamer Awards outfit",
+      "cover": "yugi-3000-pool-20261206-200252.jpg",
+      "created": "2026-12-06T20:03:14.869318+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-200252.mp4",
+      "hook": "His Streamer Awards outfit cost $4,000",
+      "moment_id": "twitch-clip:3588259489",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/FunnyVastGaurMau5-8Wvn-oYfQlJhySd_",
-      "teaser": false
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SweetRoughDumplingsStoneLightning-Z93qg9UZV3T6MqEn",
+      "teaser": true
     }
   ],
   "used_moments": [
@@ -189,6 +201,7 @@
     "twitch-clip:1980277899",
     "twitch-clip:3265332353",
     "twitch-clip:1471672374",
-    "twitch-clip:2581661368"
+    "twitch-clip:2581661368",
+    "twitch-clip:852839915"
   ]
 }
