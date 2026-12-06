@@ -1,5 +1,5 @@
 {
-  "hook_index": 3,
+  "hook_index": 5,
   "paused": false,
   "posts": [],
   "previews": [
@@ -58,32 +58,48 @@
       "mode": "dry_run",
       "moment_id": "twitch-clip:823263586",
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165014.mp4"
+    },
+    {
+      "at": "2026-12-06T16:57:18.204682+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-165216.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:208205576",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165216.mp4"
+    },
+    {
+      "at": "2026-12-06T16:57:22.997722+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-165259.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:2398032117",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165259.mp4"
     }
   ],
   "stock": [
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Chat lost it when Yugi did this\n\n\u201cStop saying you're so sorry you stupid fucks. I think she gets me mad as fuck\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-165216.jpg",
-      "created": "2026-12-06T16:52:52.031586+00:00",
-      "duration": 30.25,
-      "file": "yugi-3000-pool-20261206-165216.mp4",
-      "hook": "Chat lost it when Yugi did this",
-      "moment_id": "twitch-clip:208205576",
+      "caption": "Yugi actually said this live\n\n\u201canother one y\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-165745.jpg",
+      "created": "2026-12-06T16:58:34.406409+00:00",
+      "duration": 35.06,
+      "file": "yugi-3000-pool-20261206-165745.mp4",
+      "hook": "Yugi actually said this live",
+      "moment_id": "twitch-clip:3037980909",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/SassyPoliteSnakePeteZarollTie-cOO5uaXz42Si_cvC"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/EncouragingHeartlessTrayPastaThat-4dqqF2cLcGgOS34I"
     },
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Wait for it...\n\n\u201cliterally made the kid go to a - What do you mean? It wouldn't need my tier list! Stop! I...\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-165259.jpg",
-      "created": "2026-12-06T16:53:25.872772+00:00",
-      "duration": 22.02,
-      "file": "yugi-3000-pool-20261206-165259.mp4",
-      "hook": "Wait for it...",
-      "moment_id": "twitch-clip:2398032117",
+      "caption": "Nobody was ready for this\n\n\u201cI got it. It's that. It's cool. It's beautiful. Okay. Okay. Oh my God. I got it. I got...\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-165852.jpg",
+      "created": "2026-12-06T17:00:05.057705+00:00",
+      "duration": 45.0,
+      "file": "yugi-3000-pool-20261206-165852.mp4",
+      "hook": "Nobody was ready for this",
+      "moment_id": "twitch-clip:3774100182",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/EsteemedSingleWerewolfPartyTime-KKzEy_0qZFC1y62k"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/LittleFaithfulRhinocerosCoolCat-XtjR7lXbl2oPPQvP"
     }
   ],
   "used_moments": [
@@ -94,6 +110,8 @@
     "twitch-clip:914678986",
     "twitch-clip:2925904834",
     "twitch-clip:3743582586",
-    "twitch-clip:823263586"
+    "twitch-clip:823263586",
+    "twitch-clip:208205576",
+    "twitch-clip:2398032117"
   ]
 }
