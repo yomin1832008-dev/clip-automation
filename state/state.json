@@ -196,6 +196,21 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/SweetRoughDumplingsStoneLightning-Z93qg9UZV3T6MqEn",
       "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "Someone warned Yugi about Adapt's dye\n\nYugi gets caught off guard during the Friendsgiving stream.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi hangs out during a Friendsgiving stream",
+      "cover": "yugi-3000-pool-20261206-215318.jpg",
+      "created": "2026-12-06T21:53:51.045952+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-215318.mp4",
+      "hook": "Someone warned Yugi about Adapt's dye",
+      "moment_id": "twitch-clip:2569242175",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SassySourAniseDancingBanana--u0H6ywtSTWPlkQV",
+      "teaser": true
     }
   ],
   "used_moments": [
