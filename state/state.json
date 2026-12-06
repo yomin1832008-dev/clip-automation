@@ -1,21 +1,18 @@
 {
-  "hook_index": 2,
+  "hook_index": 4,
   "paused": false,
   "posts": [],
-  "previews": [],
-  "stock": [
+  "previews": [
     {
+      "at": "2026-12-06T15:32:12.006097+00:00",
       "campaign": "yugi-3000-pool",
-      "caption": "Yugi did NOT expect this\n\n\u201cdown here. You lost a caravan. I didn't lose a caravan. So you got one. You got a worker too. No, bro, no. No, bro. No, dude. Dude, do you...\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-152939.jpg",
-      "created": "2026-12-06T15:30:24.782264+00:00",
-      "duration": 36.37,
       "file": "yugi-3000-pool-20261206-152939.mp4",
-      "hook": "Yugi did NOT expect this",
+      "mode": "dry_run",
       "moment_id": "twitch-clip:2841675252",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/PlausibleShinyAlligatorBCouch-dvK4uc9Ndjtq6Wmu"
-    },
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-152939.mp4"
+    }
+  ],
+  "stock": [
     {
       "campaign": "yugi-3000-pool",
       "caption": "Chat lost it when Yugi did this\n\n\u201cI gotta go. Oh, I gotta go. The last one we've done, we're like the factory boys. I'm dirty. Come on.\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
@@ -27,9 +24,34 @@
       "moment_id": "twitch-clip:3786275155",
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/BigScrumptiousSpindleCorgiDerp-m86eH8GZK88Cv96Y"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Wait for it...\n\n\u201cI'll say y 'all what's on the schedule first day you can miss we're gonna visit the courthouse and test it We're black ball the second day...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-153226.jpg",
+      "created": "2026-12-06T15:33:01.169782+00:00",
+      "duration": 23.02,
+      "file": "yugi-3000-pool-20261206-153226.mp4",
+      "hook": "Wait for it...",
+      "moment_id": "twitch-clip:1547880730",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/RockyCarefulLegWTRuck-RYaQmiZKZXA7mB1P"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Yugi actually said this live\n\n\u201cWhy is she laughing? Say that you love me Say you love me Hey! Put that mic down! I'm mad! Oh my god! Oh my god!\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-153308.jpg",
+      "created": "2026-12-06T15:33:44.508846+00:00",
+      "duration": 26.02,
+      "file": "yugi-3000-pool-20261206-153308.mp4",
+      "hook": "Yugi actually said this live",
+      "moment_id": "twitch-clip:914678986",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/KawaiiOpenBarracudaDoritosChip-mszJ7yIET85B-ptl"
     }
   ],
   "used_moments": [
-    "twitch-clip:2103292711"
+    "twitch-clip:2103292711",
+    "twitch-clip:2841675252"
   ]
 }
