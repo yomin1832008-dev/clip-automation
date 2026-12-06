@@ -145,7 +145,38 @@
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-170748.mp4"
     }
   ],
-  "stock": [],
+  "stock": [
+    {
+      "ai_text": false,
+      "campaign": "yugi-3000-pool",
+      "caption": "Chat lost it when Yugi did this\n\n\u201cNo, I mean, I'm not here. I'm a fighting man. I'm fighting man. Actually, I want you in...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "",
+      "cover": "yugi-3000-pool-20261206-190543.jpg",
+      "created": "2026-12-06T19:06:10.155734+00:00",
+      "duration": 30.01,
+      "file": "yugi-3000-pool-20261206-190543.mp4",
+      "hook": "Chat lost it when Yugi did this",
+      "moment_id": "twitch-clip:852839915",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/FunnyVastGaurMau5-8Wvn-oYfQlJhySd_",
+      "teaser": false
+    },
+    {
+      "ai_text": false,
+      "campaign": "yugi-3000-pool",
+      "caption": "Wait for it...\n\n\u201cMy streamer in my streamer university chill my streamer awards fit Costed $4 ,000 fucking...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "",
+      "cover": "yugi-3000-pool-20261206-190722.jpg",
+      "created": "2026-12-06T19:07:49.728011+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-190722.mp4",
+      "hook": "Wait for it...",
+      "moment_id": "twitch-clip:3588259489",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SweetRoughDumplingsStoneLightning-Z93qg9UZV3T6MqEn",
+      "teaser": true
+    }
+  ],
   "used_moments": [
     "twitch-clip:2103292711",
     "twitch-clip:2841675252",
