@@ -58,7 +58,8 @@ def test_campaign_live():
     assert not campaign_is_live({**CAMP, "deadline": "2020-01-01"})
     assert not campaign_is_live({**CAMP, "status": "stopped"})
     assert not campaign_is_live({**CAMP, "platforms": ["tiktok"]})
-    assert campaign_is_live({**CAMP, "deadline": date(2026, 12, 10)}, today=date(2026, 12, 10))
+    assert campaign_is_live({**CAMP, "deadline": date(2026, 12, 12)}, today=date(2026, 12, 10))
+    assert not campaign_is_live({**CAMP, "deadline": date(2026, 12, 11)}, today=date(2026, 12, 10))
 
 
 def test_caption_and_rules():

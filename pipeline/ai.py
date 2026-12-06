@@ -27,7 +27,8 @@ Write three things, specific to what actually happens in THIS clip:
    situation for someone who has never seen {streamer}.
 3. caption_line: one natural sentence for the Instagram caption, max 15 words.
 
-Rules: describe only what the transcript supports, never invent events. No insults,
+Rules: describe only what the transcript supports, never invent events, places or
+people's names that are not in the transcript (no guessing where they are). No insults,
 no negative or mocking portrayal of {streamer}, no drama or rage-bait, no slurs, no
 emojis in hook or context. Plain English.
 

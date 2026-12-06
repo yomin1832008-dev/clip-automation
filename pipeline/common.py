@@ -49,7 +49,8 @@ def campaign_is_live(c: dict, today: date | None = None) -> bool:
     if dl:
         if isinstance(dl, str):
             dl = date.fromisoformat(dl)
-        if (today or date.today()) > dl:
+        # Kill switch: stop one day before the campaign ends (Council rule §3.7).
+        if (today or date.today()) >= dl - timedelta(days=1):
             return False
     return True
 
