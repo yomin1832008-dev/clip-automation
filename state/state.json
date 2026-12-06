@@ -1,5 +1,5 @@
 {
-  "hook_index": 7,
+  "hook_index": 1,
   "paused": false,
   "posts": [],
   "previews": [
@@ -44,7 +44,32 @@
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-155614.mp4"
     }
   ],
-  "stock": [],
+  "stock": [
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Yugi went too far\n\n\u201cis that me M donated one dollar you give I get lit will I get banned Hold on he kind of...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-164930.jpg",
+      "created": "2026-12-06T16:50:05.897393+00:00",
+      "duration": 25.02,
+      "file": "yugi-3000-pool-20261206-164930.mp4",
+      "hook": "Yugi went too far",
+      "moment_id": "twitch-clip:3743582586",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/JazzyGoodYakStinkyCheese-q7XBPYl57qr77HWg"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Yugi did NOT expect this\n\n\u201cthe GT6. And when he kicked, he could kick cars flying. Dude, he's definitely having too...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-165014.jpg",
+      "created": "2026-12-06T16:50:46.507912+00:00",
+      "duration": 18.52,
+      "file": "yugi-3000-pool-20261206-165014.mp4",
+      "hook": "Yugi did NOT expect this",
+      "moment_id": "twitch-clip:823263586",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SlickPlayfulArtichokeFUNgineer-e-vg6EJZrbEx41xn"
+    }
+  ],
   "used_moments": [
     "twitch-clip:2103292711",
     "twitch-clip:2841675252",
