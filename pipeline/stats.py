@@ -118,7 +118,8 @@ def lessons(posts: list[dict]) -> list[str]:
                     out.append(f"**{name}:** `{best}` averages {ok[best]:,.0f} views vs "
                                f"{ok[worst]:,.0f} for `{worst}`. Use more of `{best}`.")
     # Retention advice works per reel, so it can start early.
-    wps = [(p, _watch_pct(p)) for p in posts if _watch_pct(p) is not None]
+    wps = [(p, _watch_pct(p)) for p in posts if _watch_pct(p) is not None
+           and float((p.get("metrics") or {}).get("views") or 0) >= 200]
     if wps:
         avg = sum(w for _, w in wps) / len(wps)
         if avg < 40:
