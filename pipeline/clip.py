@@ -13,7 +13,8 @@ from pathlib import Path
 from . import render, sources
 from .captions import build_caption, check_clip, pick_hook
 from .common import (STOCK_RELEASE, WORK, campaign_is_live, load_campaigns,
-                     load_config, load_state, log, release_upload, save_state)
+                     load_config, load_state, log, release_assets, release_delete_asset,
+                     release_upload, save_state)
 
 
 def _used(state: dict) -> set[str]:
@@ -91,9 +92,21 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
     return item
 
 
+def clean_orphans(state: dict) -> None:
+    """Delete stock files that the state no longer points to."""
+    keep = {s["file"] for s in state.get("stock", [])} | \
+           {s.get("cover") for s in state.get("stock", []) if s.get("cover")}
+    for name in release_assets(STOCK_RELEASE):
+        if name not in keep:
+            release_delete_asset(STOCK_RELEASE, name)
+            log(f"removed orphan {name}")
+
+
 def fill_stock(local: bool = False) -> int:
     cfg = load_config()
     state = load_state()
+    if not local:
+        clean_orphans(state)
     campaigns = load_campaigns()
     if not campaigns:
         log("no live campaigns; nothing to make")

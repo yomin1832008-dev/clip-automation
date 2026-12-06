@@ -195,3 +195,9 @@ def open_issue(title: str, body: str, labels: list[str]) -> str:
 
 def log(msg: str) -> None:
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def release_assets(tag: str) -> list[str]:
+    r = subprocess.run(["gh", "api", f"repos/{repo()}/releases/tags/{tag}",
+                        "--jq", ".assets[].name"], capture_output=True, text=True)
+    return r.stdout.split() if r.returncode == 0 else []
