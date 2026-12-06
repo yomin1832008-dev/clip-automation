@@ -1,7 +1,19 @@
 {
-  "hook_index": 1,
+  "hook_index": 3,
   "paused": false,
-  "posts": [],
+  "posts": [
+    {
+      "at": "2026-12-06T17:21:44.682160+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-170934.mp4",
+      "hook": "Yugi went too far",
+      "hour_local": 22,
+      "media_id": "18031764239696539",
+      "mode": "auto",
+      "moment_id": "twitch-clip:4047253319",
+      "permalink": "https://www.instagram.com/reel/DgnYRrZBE8j/"
+    }
+  ],
   "previews": [
     {
       "at": "2026-12-06T15:32:12.006097+00:00",
@@ -111,18 +123,6 @@
   "stock": [
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Yugi went too far\n\n\u201cwhy the hell do we have Tariq with an ascendant? Whoa Is this is this lays? Oh my god. No...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-170934.jpg",
-      "created": "2026-12-06T17:09:59.271729+00:00",
-      "duration": 28.0,
-      "file": "yugi-3000-pool-20261206-170934.mp4",
-      "hook": "Yugi went too far",
-      "moment_id": "twitch-clip:4047253319",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/TolerantPuzzledRatBabyRage-xK9px4SknS8c_cge"
-    },
-    {
-      "campaign": "yugi-3000-pool",
       "caption": "Yugi did NOT expect this\n\n\u201cOkay, I know what to go. Okay. Okay. What the fuck I thought you know fucks in brown my...\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "cover": "yugi-3000-pool-20261206-171008.jpg",
       "created": "2026-12-06T17:10:36.691906+00:00",
@@ -132,6 +132,30 @@
       "moment_id": "twitch-clip:174406327",
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/PrettiestCarefulCockroachDoubleRainbow-UHW3ANuFGkdVME9Q"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Chat lost it when Yugi did this\n\n\u201cuuu\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-172237.jpg",
+      "created": "2026-12-06T17:23:11.233371+00:00",
+      "duration": 28.0,
+      "file": "yugi-3000-pool-20261206-172237.mp4",
+      "hook": "Chat lost it when Yugi did this",
+      "moment_id": "twitch-clip:3363277374",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/CrowdedWimpySangCmonBruh-NunU_SWYtple9YLD"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Wait for it...\n\n\u201chave but has like crazy in the past five months and and of me knowing him But at the end...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-172320.jpg",
+      "created": "2026-12-06T17:23:48.054992+00:00",
+      "duration": 28.0,
+      "file": "yugi-3000-pool-20261206-172320.mp4",
+      "hook": "Wait for it...",
+      "moment_id": "twitch-clip:3674872930",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SparklyIgnorantLadiesWow-r3lQPv6-cahMqBTn"
     }
   ],
   "used_moments": [
@@ -151,6 +175,8 @@
     "twitch-clip:460148010",
     "twitch-clip:2568692001",
     "twitch-clip:2094388317",
-    "twitch-clip:2483958729"
+    "twitch-clip:2483958729",
+    "twitch-clip:4047253319",
+    "twitch-clip:1741331619"
   ]
 }
