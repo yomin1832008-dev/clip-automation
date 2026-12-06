@@ -1,5 +1,5 @@
 {
-  "hook_index": 5,
+  "hook_index": 7,
   "paused": false,
   "posts": [],
   "previews": [
@@ -10,60 +10,72 @@
       "mode": "dry_run",
       "moment_id": "twitch-clip:2841675252",
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-152939.mp4"
+    },
+    {
+      "at": "2026-12-06T16:42:47.986274+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-153034.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:3786275155",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-153034.mp4"
+    },
+    {
+      "at": "2026-12-06T16:42:54.483647+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-153226.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:1547880730",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-153226.mp4"
+    },
+    {
+      "at": "2026-12-06T16:43:00.663662+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-153308.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:914678986",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-153308.mp4"
+    },
+    {
+      "at": "2026-12-06T16:43:07.060646+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-155614.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:2925904834",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-155614.mp4"
     }
   ],
   "stock": [
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Chat lost it when Yugi did this\n\n\u201cI gotta go. Oh, I gotta go. The last one we've done, we're like the factory boys. I'm dirty. Come on.\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-153034.jpg",
-      "created": "2026-12-06T15:31:06.443400+00:00",
-      "duration": 24.02,
-      "file": "yugi-3000-pool-20261206-153034.mp4",
-      "hook": "Chat lost it when Yugi did this",
-      "moment_id": "twitch-clip:3786275155",
+      "caption": "This is why people watch Yugi\n\n\u201cno, no, leave me I don't want whatever What the fuck does that mean? I want my red shit....\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-164319.jpg",
+      "created": "2026-12-06T16:43:44.489966+00:00",
+      "duration": 25.02,
+      "file": "yugi-3000-pool-20261206-164319.mp4",
+      "hook": "This is why people watch Yugi",
+      "moment_id": "twitch-clip:3743582586",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/BigScrumptiousSpindleCorgiDerp-m86eH8GZK88Cv96Y"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/JazzyGoodYakStinkyCheese-q7XBPYl57qr77HWg"
     },
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Wait for it...\n\n\u201cI'll say y 'all what's on the schedule first day you can miss we're gonna visit the courthouse and test it We're black ball the second day...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-153226.jpg",
-      "created": "2026-12-06T15:33:01.169782+00:00",
-      "duration": 23.02,
-      "file": "yugi-3000-pool-20261206-153226.mp4",
-      "hook": "Wait for it...",
-      "moment_id": "twitch-clip:1547880730",
+      "caption": "The ending got me\n\n\u201cthe GT6. And when he kicked, he could kick cars flying. Dude, he's definitely having too...\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-164351.jpg",
+      "created": "2026-12-06T16:44:13.050555+00:00",
+      "duration": 18.52,
+      "file": "yugi-3000-pool-20261206-164351.mp4",
+      "hook": "The ending got me",
+      "moment_id": "twitch-clip:823263586",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/RockyCarefulLegWTRuck-RYaQmiZKZXA7mB1P"
-    },
-    {
-      "campaign": "yugi-3000-pool",
-      "caption": "Yugi actually said this live\n\n\u201cWhy is she laughing? Say that you love me Say you love me Hey! Put that mic down! I'm mad! Oh my god! Oh my god!\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-153308.jpg",
-      "created": "2026-12-06T15:33:44.508846+00:00",
-      "duration": 26.02,
-      "file": "yugi-3000-pool-20261206-153308.mp4",
-      "hook": "Yugi actually said this live",
-      "moment_id": "twitch-clip:914678986",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/KawaiiOpenBarracudaDoritosChip-mszJ7yIET85B-ptl"
-    },
-    {
-      "campaign": "yugi-3000-pool",
-      "caption": "Nobody was ready for this\n\n\u201cGoodnight JT. J7. I know you don't like it when I wear tight jeans. So I got baggy jeans....\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-155614.jpg",
-      "created": "2026-12-06T15:57:03.412641+00:00",
-      "duration": 33.75,
-      "file": "yugi-3000-pool-20261206-155614.mp4",
-      "hook": "Nobody was ready for this",
-      "moment_id": "twitch-clip:2925904834",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/HorribleViscousAnisePunchTrees-AfSyBiQLsJO8imA-"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SlickPlayfulArtichokeFUNgineer-e-vg6EJZrbEx41xn"
     }
   ],
   "used_moments": [
     "twitch-clip:2103292711",
-    "twitch-clip:2841675252"
+    "twitch-clip:2841675252",
+    "twitch-clip:3786275155",
+    "twitch-clip:1547880730",
+    "twitch-clip:914678986",
+    "twitch-clip:2925904834"
   ]
 }
