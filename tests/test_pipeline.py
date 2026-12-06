@@ -157,3 +157,17 @@ def test_captions_never_overlap():
             spans.append((to_s(a), to_s(b)))
     spans.sort()
     assert all(spans[i][1] <= spans[i + 1][0] + 1e-6 for i in range(len(spans) - 1))
+
+
+def test_lessons():
+    from datetime import timezone
+    from pipeline.stats import lessons
+    old = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
+    posts = []
+    for i in range(6):
+        posts.append({"at": old, "hook": "A" if i < 3 else "B", "hour_local": 20, "duration": 30,
+                      "permalink": f"p{i}", "metrics": {"views": 1000 if i < 3 else 300,
+                      "likes": 5, "ig_reels_avg_watch_time": 9000}})
+    out = " ".join(lessons(posts))
+    assert "`A` averages 1,000" in out and "Retention" in out
+    assert "Not enough data" in " ".join(lessons(posts[:2]))

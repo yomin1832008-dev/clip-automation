@@ -196,6 +196,7 @@ def post_next() -> str:
             rec.update(res)
             rec["hook"] = item.get("hook")
             rec["hour_local"] = at.hour
+            rec["duration"] = item.get("duration")
             state.setdefault("posts", []).append(rec)
             state.setdefault("used_moments", []).append(item["moment_id"])
             _drop_from_stock(state, item)
