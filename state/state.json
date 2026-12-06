@@ -1,5 +1,5 @@
 {
-  "hook_index": 3,
+  "hook_index": 5,
   "paused": false,
   "posts": [
     {
@@ -144,6 +144,30 @@
       "moment_id": "twitch-clip:3674872930",
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/SparklyIgnorantLadiesWow-r3lQPv6-cahMqBTn"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Yugi actually said this live\n\n\u201cbro? What the fuck are you saying? Now now that's definitely an opener what the fuck\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-175523.jpg",
+      "created": "2026-12-06T17:56:01.491812+00:00",
+      "duration": 28.0,
+      "file": "yugi-3000-pool-20261206-175523.mp4",
+      "hook": "Yugi actually said this live",
+      "moment_id": "twitch-clip:3608856344",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/AliveCulturedPistachioDansGame-VYQf0Q3HNwUxscyI"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Nobody was ready for this\n\n\u201cI don't know what the fuck they got going on How is there always drama? Oh see it's like...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-175609.jpg",
+      "created": "2026-12-06T17:56:53.062002+00:00",
+      "duration": 30.02,
+      "file": "yugi-3000-pool-20261206-175609.mp4",
+      "hook": "Nobody was ready for this",
+      "moment_id": "twitch-clip:3729231470",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/DifferentCalmSquidPhilosoraptor-TYKP1d53qRkQrqZr"
     }
   ],
   "used_moments": [
@@ -165,6 +189,8 @@
     "twitch-clip:2094388317",
     "twitch-clip:2483958729",
     "twitch-clip:4047253319",
-    "twitch-clip:1741331619"
+    "twitch-clip:1741331619",
+    "twitch-clip:3363277374",
+    "twitch-clip:1546413780"
   ]
 }
