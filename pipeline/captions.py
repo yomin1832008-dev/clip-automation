@@ -28,6 +28,9 @@ def build_caption(cfg: dict, campaign: dict, hook: str, transcript: str, title: 
     quote = _snippet(transcript) or _snippet(title)
     if quote:
         lines += ["", f"“{quote}”"]
+    ctas = cfg.get("ctas") or []
+    if ctas:
+        lines += ["", ctas[abs(hash(hook + (transcript or "")[:20])) % len(ctas)]]
     if campaign.get("required_text"):
         lines += ["", str(campaign["required_text"]).strip()]
     if streamer:

@@ -11,10 +11,12 @@ min_minutes_between_posts: 50
 
 # Only post while you are awake, because Content Rewards requires the
 # submission within 30 minutes of publishing (Clipper Terms 7.12).
+# 19:00-01:30 Pakistan = 9 AM-3:30 PM US Eastern and 2-8:30 PM UK. Reach campaigns
+# need 50%+ of your audience from US/CA/UK/AU/NZ, so post while they scroll.
 timezone: Asia/Karachi
 posting_window:
-  start: "13:00"
-  end: "01:00"      # may wrap past midnight
+  start: "19:00"
+  end: "01:30"      # may wrap past midnight
 
 # How many finished clips to keep ready.
 stock_target: 4
@@ -27,6 +29,22 @@ clip:
   max_seconds: 45
   payoff_at_seconds: 11      # loudest moment lands about here
   whisper_model: base.en     # tiny.en is faster, base.en is more accurate
+
+# Background music: a trending track Instagram licenses for API posts
+# (Instagram Audio API), mixed low under the stream audio. Never baked-in
+# copyrighted songs: those get Reels muted or removed.
+music:
+  enabled: true
+  audio_volume: 12     # 1-100, the music
+  video_volume: 100    # 1-100, the stream audio
+  queries: ["phonk", "trending", ""]   # tried in order; "" = Instagram's trending list
+
+# One short line under the quote to pull comments (rotated).
+ctas:
+  - "Would you have done the same? 👇"
+  - "Rate this 1-10 👇"
+  - "Tag someone who needs to see this"
+  - "Was this a W or an L? 👇"
 
 # Extra hashtags added after the campaign's required ones (keep it to 3).
 default_hashtags: ["#gaming", "#streamer", "#clips"]

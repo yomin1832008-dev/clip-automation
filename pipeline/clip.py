@@ -71,9 +71,12 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     out = workdir / f"{campaign['slug']}-{stamp}.mp4"
     render.render(src, out, start, end, words, hook)
+    cover = render.make_cover(out, out.with_suffix(".jpg"),
+                              min(payoff, max(0.0, end - start - 1)), hook)
 
     item = {
         "moment_id": moment_id, "campaign": campaign["slug"], "file": out.name,
+        "cover": cover.name,
         "caption": caption, "hook": hook, "duration": round(end - start, 2),
         "source": cand["source"], "source_url": cand["url"],
         "created": datetime.now(timezone.utc).isoformat(),
@@ -128,6 +131,7 @@ def fill_stock(local: bool = False) -> int:
                 if item:
                     if not local:
                         release_upload(STOCK_RELEASE, Path(item["path"]))
+                        release_upload(STOCK_RELEASE, Path(item["path"]).with_suffix(".jpg"))
                         shutil.rmtree(wd, ignore_errors=True)
                         item.pop("path", None)
                     state.setdefault("stock", []).append(item)

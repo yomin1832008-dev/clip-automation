@@ -6,6 +6,7 @@ auto:    the clip is published as an Instagram Reel and a 'submit now' issue
 """
 from __future__ import annotations
 
+import json
 import os
 import time
 from datetime import datetime, timedelta, timezone
@@ -38,33 +39,21 @@ def _check(r: requests.Response) -> dict:
     return data
 
 
-def publish_reel(video: Path, caption: str) -> dict:
-    token = os.environ["IG_ACCESS_TOKEN"]
-    ig_user = os.environ["IG_USER_ID"]
-    # 1. container for a resumable upload
-    c = _check(requests.post(f"{GRAPH}/{ig_user}/media", data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": caption,
-        "share_to_feed": "true", "access_token": token}, timeout=60))
-    cid = c["id"]
-    # 2. upload the bytes
-    size = video.stat().st_size
-    with open(video, "rb") as f:
-        _check(requests.post(f"{RUPLOAD}/{cid}", data=f, timeout=600, headers={
-            "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)}))
-    # 3. wait for Instagram to process it
+def _wait(cid: str, token: str) -> None:
     status = ""
     for _ in range(60):
         s = _check(requests.get(f"{GRAPH}/{cid}", params={
             "fields": "status_code,status", "access_token": token}, timeout=30))
         status = s.get("status_code", "")
         if status == "FINISHED":
-            break
+            return
         if status in ("ERROR", "EXPIRED"):
             raise InstagramError(f"processing {status}: {s.get('status')}")
         time.sleep(10)
-    else:
-        raise InstagramError(f"processing timed out (last status {status})")
-    # 4. publish
+    raise InstagramError(f"processing timed out (last status {status})")
+
+
+def _publish(cid: str, token: str, ig_user: str) -> dict:
     p = _check(requests.post(f"{GRAPH}/{ig_user}/media_publish", data={
         "creation_id": cid, "access_token": token}, timeout=60))
     mid = p["id"]
@@ -73,9 +62,77 @@ def publish_reel(video: Path, caption: str) -> dict:
     return {"media_id": mid, "permalink": info.get("permalink", "")}
 
 
+def pick_music(cfg: dict, state: dict, seconds: float) -> dict | None:
+    """A trending track that Instagram licenses for API use (Audio API)."""
+    mcfg = cfg.get("music") or {}
+    if not mcfg.get("enabled"):
+        return None
+    token, ig_user = os.environ["IG_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
+    recent = set(state.get("recent_audio", [])[-15:])
+    for q in mcfg.get("queries") or [""]:
+        params = {"audio_type": "music", "user_id": ig_user, "access_token": token}
+        if q:
+            params["search_query"] = q
+        items = []
+        try:
+            r = requests.get(f"{GRAPH}/ig_audio", params=params, timeout=30)
+            if r.status_code == 200:
+                items = r.json().get("data", [])
+            else:
+                log(f"audio search HTTP {r.status_code}: {r.text[:200]}")
+        except Exception as e:  # noqa: BLE001
+            log(f"audio search failed: {e}")
+        for a in items:
+            aid = str(a.get("audio_id") or a.get("id") or "")
+            if aid and aid not in recent and int(a.get("duration_in_ms") or 0) >= seconds * 1000:
+                return {"audio_id": aid, "title": a.get("title", ""),
+                        "artist": a.get("display_artist", "")}
+    return None
+
+
+def publish_reel(video: Path, caption: str, *, video_url: str = "", cover_url: str = "",
+                 music: dict | None = None, cfg: dict | None = None) -> dict:
+    token = os.environ["IG_ACCESS_TOKEN"]
+    ig_user = os.environ["IG_USER_ID"]
+    base = {"media_type": "REELS", "caption": caption, "share_to_feed": "true",
+            "access_token": token}
+    if cover_url:
+        base["cover_url"] = cover_url
+
+    # Licensed music at low volume needs the video_url route.
+    if music and video_url:
+        mcfg = (cfg or {}).get("music") or {}
+        try:
+            c = _check(requests.post(f"{GRAPH}/{ig_user}/media", data={
+                **base, "video_url": video_url,
+                "audio_configuration": json.dumps({
+                    "audio_id": music["audio_id"],
+                    "audio_volume": int(mcfg.get("audio_volume", 12)),
+                    "video_volume": int(mcfg.get("video_volume", 100))})}, timeout=60))
+            _wait(c["id"], token)
+            res = _publish(c["id"], token, ig_user)
+            res["music"] = music
+            return res
+        except InstagramError as e:
+            log(f"music upload failed, posting without music: {e}")
+
+    # Plain resumable upload of the file.
+    c = _check(requests.post(f"{GRAPH}/{ig_user}/media", data={
+        **base, "upload_type": "resumable"}, timeout=60))
+    cid = c["id"]
+    size = video.stat().st_size
+    with open(video, "rb") as f:
+        _check(requests.post(f"{RUPLOAD}/{cid}", data=f, timeout=600, headers={
+            "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)}))
+    _wait(cid, token)
+    return _publish(cid, token, ig_user)
+
+
 def _drop_from_stock(state: dict, item: dict) -> None:
     state["stock"] = [s for s in state["stock"] if s["file"] != item["file"]]
     release_delete_asset(STOCK_RELEASE, item["file"])
+    if item.get("cover"):
+        release_delete_asset(STOCK_RELEASE, item["cover"])
 
 
 def post_next() -> str:
@@ -108,8 +165,18 @@ def post_next() -> str:
                "mode": mode}
 
         if mode == "auto":
-            res = publish_reel(local, item["caption"])
+            asset = f"https://github.com/{repo()}/releases/download/{STOCK_RELEASE}/"
+            use_music = camp.get("music", True)
+            music = pick_music(cfg, state, float(item["duration"])) if use_music else None
+            res = publish_reel(local, item["caption"],
+                               video_url=asset + item["file"],
+                               cover_url=asset + item["cover"] if item.get("cover") else "",
+                               music=music, cfg=cfg)
+            if res.get("music"):
+                state.setdefault("recent_audio", []).append(res["music"]["audio_id"])
             rec.update(res)
+            rec["hook"] = item.get("hook")
+            rec["hour_local"] = at.hour
             state.setdefault("posts", []).append(rec)
             state.setdefault("used_moments", []).append(item["moment_id"])
             _drop_from_stock(state, item)

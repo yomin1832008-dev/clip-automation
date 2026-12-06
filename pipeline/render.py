@@ -7,6 +7,8 @@ from pathlib import Path
 from .common import log, run
 
 W, H = 1080, 1920
+FONT = "Bangers"  # SIL OFL, closest free match to the MrBeast caption look
+FONTS_DIR = Path(__file__).resolve().parent.parent / "fonts"
 HOOK_SECONDS = 2.5
 
 
@@ -67,24 +69,25 @@ def _esc(text: str) -> str:
 
 
 def build_ass(words: list[dict], hook: str, duration: float) -> str:
-    head = f"""[Script Info]
+    head = """[Script Info]
 ScriptType: v4.00+
-PlayResX: {W}
-PlayResY: {H}
+PlayResX: 1080
+PlayResY: 1920
 WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Hook,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,3,0,0,8,70,70,300,1
-Style: Cap,DejaVu Sans,88,&H00FFFFFF,&H0000F0FF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,2,2,60,60,520,1
+Style: Hook,{FONT},150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,2,0,1,10,5,8,60,60,190,1
+Style: Cap,{FONT},160,&H00FFFFFF,&H0000F0FF,&H00000000,&H80000000,0,0,0,0,100,100,2,0,1,11,5,2,50,50,470,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-"""
+""".replace("{FONT}", FONT)
     lines = []
     if hook:
         lines.append(f"Dialogue: 1,{_ts(0)},{_ts(min(HOOK_SECONDS, duration))},Hook,,0,0,0,,"
-                     f"{_esc(hook.upper())}")
+                     "{\\fscx70\\fscy70\\t(0,120,\\fscx100\\fscy100)\\c&H0000F0FF&}"
+                     + _esc(hook.upper()))
     # 1-3 words per card; the current word is yellow.
     i = 0
     while i < len(words):
@@ -100,7 +103,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             parts = []
             for m, x in enumerate(chunk):
                 t = _esc(x["w"]).upper()
-                parts.append("{\\c&H0000F0FF&}" + t + "{\\c&H00FFFFFF&}" if m == k else t)
+                parts.append("{\\c&H0000F0FF&\\fscx118\\fscy118\\t(0,90,\\fscx100\\fscy100)}"
+                             + t + "{\\c&H00FFFFFF&\\fscx100\\fscy100}" if m == k else t)
             lines.append(f"Dialogue: 0,{_ts(start)},{_ts(min(end, duration))},Cap,,0,0,0,,"
                          + " ".join(parts))
         i += len(chunk)
@@ -109,13 +113,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 # ------------------------------------------------------------ ffmpeg
 
+def _farg(p: Path) -> str:
+    return str(p).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
+
+
 def render(src: Path, out: Path, start: float, end: float, words: list[dict],
            hook: str) -> Path:
     """`words` must already be relative to `start`."""
     duration = end - start
     ass = out.with_suffix(".ass")
     ass.write_text(build_ass(words, hook, duration), encoding="utf-8")
-    ass_arg = str(ass).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
+    ass_arg = _farg(ass)
+    fonts_arg = _farg(FONTS_DIR)
     vf = (
         f"[0:v]split=2[a][b];"
         f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
@@ -123,7 +132,7 @@ def render(src: Path, out: Path, start: float, end: float, words: list[dict],
         f"[b]scale=w='if(gt(a,{W}/760),-2,{W})':h='if(gt(a,{W}/760),760,-2)',"
         f"crop='min(iw,{W})':'min(ih,1700)'[fg];"
         f"[bg][fg]overlay=(W-w)/2:(H-h)/2-80,"
-        f"subtitles='{ass_arg}',fps=30,format=yuv420p[v]"
+        f"subtitles='{ass_arg}':fontsdir='{fonts_arg}',fps=30,format=yuv420p[v]"
     )
     run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.2f}", "-to", f"{end:.2f}",
          "-i", str(src), "-filter_complex", vf, "-map", "[v]", "-map", "0:a?",
@@ -141,3 +150,16 @@ def probe_duration(media: Path) -> float:
         return float(out)
     except ValueError:
         return 0.0
+
+
+def make_cover(video: Path, out: Path, at: float, text: str) -> Path:
+    """Reel cover: the frame at `at` seconds with the hook in big Bangers text."""
+    ass = out.with_suffix(".cover.ass")
+    ass.write_text(build_ass([], "", 1).split("[Events]")[0] + "[Events]\n"
+                   "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+                   "Dialogue: 0,0:00:00.00,0:00:05.00,Hook,,0,0,0,,{\\an8\\fs200\\c&H0000F0FF&}"
+                   + _esc(text.upper()) + "\n", encoding="utf-8")
+    run(["ffmpeg", "-y", "-v", "error", "-ss", f"{max(0.0, at):.2f}", "-i", str(video),
+         "-frames:v", "1", "-vf", f"subtitles='{_farg(ass)}':fontsdir='{_farg(FONTS_DIR)}'",
+         "-q:v", "3", str(out)])
+    return out

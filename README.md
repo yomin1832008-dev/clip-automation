@@ -16,6 +16,16 @@ Posts only happen inside `posting_window` (default 13:00–01:00 Pakistan time) 
 awake for the 30-minute submit rule. Submissions stay manual on purpose: Content Rewards
 terms ban bots on the platform, and one ban would also hit your other accounts there.
 
+## Style (from research on clip pages)
+- Captions: Bangers font (free SIL licence, closest to the MrBeast caption look), white with a
+  thick black outline, current word yellow with a pop-in. Hook line in yellow for the first 2.5 s.
+- Cover: the payoff frame with the hook in big yellow text, so the grid looks consistent.
+- Caption text: hook, a quote from the clip, one comment prompt, credit, 3–5 hashtags.
+- Music: a trending track picked through Instagram's Audio API (licensed for API posts),
+  mixed at 12% under the stream audio. Turn off per campaign with `music: false`.
+- Timing: 19:00–01:30 Pakistan time (US morning to afternoon, UK afternoon to evening).
+- No fake location tags: they do not change who sees the reel and can look like audience gaming.
+
 ## Commands (comment on any issue)
 `/pause` · `/resume` · `/mode auto` · `/mode dry_run` · `/stop <campaign>` · `/start <campaign>` · `/status`
 
