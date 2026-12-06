@@ -145,7 +145,23 @@
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-170748.mp4"
     }
   ],
-  "stock": [],
+  "stock": [
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "Yugi wants Joe in his fight corner\n\nYugi lets Joe know that he really wants him in his corner.\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi talks to Joe while streaming from a warehouse",
+      "cover": "yugi-3000-pool-20261206-192524.jpg",
+      "created": "2026-12-06T19:25:56.553628+00:00",
+      "duration": 30.01,
+      "file": "yugi-3000-pool-20261206-192524.mp4",
+      "hook": "Yugi wants Joe in his fight corner",
+      "moment_id": "twitch-clip:852839915",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/FunnyVastGaurMau5-8Wvn-oYfQlJhySd_",
+      "teaser": false
+    }
+  ],
   "used_moments": [
     "twitch-clip:2103292711",
     "twitch-clip:2841675252",
