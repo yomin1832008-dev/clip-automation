@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import os
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -114,15 +114,19 @@ def post_next() -> str:
             state.setdefault("used_moments", []).append(item["moment_id"])
             _drop_from_stock(state, item)
             save_state(state)
+            owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
+            deadline = (datetime.now(timezone.utc).astimezone(at.tzinfo)
+                        + timedelta(minutes=30)).strftime("%I:%M %p")
             body = (
-                f"**Submit this within 30 minutes** (Content Rewards rule 7.12).\n\n"
-                f"1. Open the campaign: {camp.get('campaign_url', '(no link saved)')}\n"
-                f"2. Submit this post: {res['permalink']}\n"
-                f"3. Close this issue when done.\n\n"
+                f"@{owner} **Submit before {deadline}** (30-minute rule).\n\n"
+                f"### 1️⃣ Post link (copy this)\n{res['permalink']}\n\n"
+                f"### 2️⃣ Campaign (open, tap Submit, paste)\n"
+                f"{camp.get('campaign_url', '(no link saved)')}\n\n"
+                f"Close this issue when done.\n\n---\n"
                 f"Campaign: `{camp['slug']}` · Length: {item['duration']}s · "
                 f"Source: {item['source_url']}\n\n**Caption used**\n\n```\n{item['caption']}\n```"
             )
-            open_issue(f"📮 Submit now: {camp.get('name', camp['slug'])}", body, ["submit"])
+            open_issue(f"📮 SUBMIT by {deadline}: {camp.get('name', camp['slug'])}", body, ["submit"])
             log(f"posted {res['permalink']}")
             return "posted"
 
@@ -134,6 +138,7 @@ def post_next() -> str:
         _drop_from_stock(state, item)
         save_state(state)
         body = (
+            f"@{os.environ.get('GITHUB_REPOSITORY_OWNER', '')} "
             f"Dry run: this would have been posted now.\n\n"
             f"▶️ **Watch:** {url}\n\n"
             f"Campaign: `{camp['slug']}` · Length: {item['duration']}s · Hook: {item['hook']}\n"
