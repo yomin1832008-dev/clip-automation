@@ -1,5 +1,5 @@
 {
-  "hook_index": 1,
+  "hook_index": 3,
   "paused": false,
   "posts": [],
   "previews": [
@@ -42,32 +42,48 @@
       "mode": "dry_run",
       "moment_id": "twitch-clip:2925904834",
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-155614.mp4"
+    },
+    {
+      "at": "2026-12-06T16:52:01.141629+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-164930.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:3743582586",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-164930.mp4"
+    },
+    {
+      "at": "2026-12-06T16:52:06.431501+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-165014.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:823263586",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165014.mp4"
     }
   ],
   "stock": [
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Yugi went too far\n\n\u201cis that me M donated one dollar you give I get lit will I get banned Hold on he kind of...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-164930.jpg",
-      "created": "2026-12-06T16:50:05.897393+00:00",
-      "duration": 25.02,
-      "file": "yugi-3000-pool-20261206-164930.mp4",
-      "hook": "Yugi went too far",
-      "moment_id": "twitch-clip:3743582586",
+      "caption": "Chat lost it when Yugi did this\n\n\u201cStop saying you're so sorry you stupid fucks. I think she gets me mad as fuck\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-165216.jpg",
+      "created": "2026-12-06T16:52:52.031586+00:00",
+      "duration": 30.25,
+      "file": "yugi-3000-pool-20261206-165216.mp4",
+      "hook": "Chat lost it when Yugi did this",
+      "moment_id": "twitch-clip:208205576",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/JazzyGoodYakStinkyCheese-q7XBPYl57qr77HWg"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/SassyPoliteSnakePeteZarollTie-cOO5uaXz42Si_cvC"
     },
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Yugi did NOT expect this\n\n\u201cthe GT6. And when he kicked, he could kick cars flying. Dude, he's definitely having too...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-165014.jpg",
-      "created": "2026-12-06T16:50:46.507912+00:00",
-      "duration": 18.52,
-      "file": "yugi-3000-pool-20261206-165014.mp4",
-      "hook": "Yugi did NOT expect this",
-      "moment_id": "twitch-clip:823263586",
+      "caption": "Wait for it...\n\n\u201cliterally made the kid go to a - What do you mean? It wouldn't need my tier list! Stop! I...\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-165259.jpg",
+      "created": "2026-12-06T16:53:25.872772+00:00",
+      "duration": 22.02,
+      "file": "yugi-3000-pool-20261206-165259.mp4",
+      "hook": "Wait for it...",
+      "moment_id": "twitch-clip:2398032117",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/SlickPlayfulArtichokeFUNgineer-e-vg6EJZrbEx41xn"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/EsteemedSingleWerewolfPartyTime-KKzEy_0qZFC1y62k"
     }
   ],
   "used_moments": [
@@ -76,6 +92,8 @@
     "twitch-clip:3786275155",
     "twitch-clip:1547880730",
     "twitch-clip:914678986",
-    "twitch-clip:2925904834"
+    "twitch-clip:2925904834",
+    "twitch-clip:3743582586",
+    "twitch-clip:823263586"
   ]
 }
