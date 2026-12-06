@@ -77,11 +77,21 @@ def _gemini_candidates(key: str, preferred: str) -> list[str]:
         def ver(n: str) -> tuple:
             return tuple(float(x) for x in re.findall(r"\d+(?:\.\d+)?", n)) or (0.0,)
         names.sort(key=ver, reverse=True)
+        # Lighter models last: less capable but usually less busy.
+        lites = []
+        try:
+            lites = [m.get("name", "").split("/")[-1] for m in r.json().get("models", [])
+                     if "flash-lite" in m.get("name", "") and "preview" not in m.get("name", "")
+                     and "generateContent" in (m.get("supportedGenerationMethods") or [])]
+        except Exception:  # noqa: BLE001
+            pass
+        lites.sort(key=ver, reverse=True)
+        names = [n for n in names if not n.startswith("gemini-2.")] + lites[:2]
         if names:
             log(f"  gemini models available: {', '.join(names[:4])}")
         _gemini_models = names
     out = [preferred] + [n for n in _gemini_models if n != preferred]
-    return out[:5]
+    return out[:6]
 
 
 def _gemini(prompt: str, key: str, model: str) -> str:
@@ -138,3 +148,9 @@ def write_text(cfg: dict, streamer: str, transcript: str, title: str) -> dict | 
     if out:
         log(f"  AI hook: {out['hook']} | context: {out['context']}")
     return out
+
+
+def available(cfg: dict) -> bool:
+    """True when AI text is switched on and a key is configured."""
+    return bool((cfg.get("ai") or {}).get("enabled", True)) and bool(
+        os.environ.get("GEMINI_API_KEY") or os.environ.get("ANTHROPIC_API_KEY"))

@@ -85,6 +85,12 @@ def make_from_candidate(cfg: dict, state: dict, campaign: dict, cand: dict,
     streamer = campaign.get("streamer") or cand["source"].split(":", 1)[-1]
     text = render.transcript_text(words)
     written = ai.write_text(cfg, streamer, text, cand.get("title", ""))
+    if not written and ai.available(cfg) and state.get("stock"):
+        # AI is busy right now; keep this moment fresh and try it next run
+        # instead of spending it on a generic hook.
+        log(f"  defer {moment_id}: AI text unavailable, retry next run")
+        state["_ai_busy"] = True
+        return None
     if written:
         hook, context = written["hook"], written["context"]
         caption = build_caption(cfg, campaign, hook, written.get("caption_line") or text,
@@ -174,6 +180,8 @@ def fill_stock(local: bool = False) -> int:
                     log(f"  failed {cand['moment_id']}: {e}")
                     state.setdefault("used_moments", []).append(cand["moment_id"])
                     item = None
+                if state.get("_ai_busy"):
+                    break
                 if item:
                     if not local:
                         release_upload(STOCK_RELEASE, Path(item["path"]))
@@ -187,7 +195,7 @@ def fill_stock(local: bool = False) -> int:
                     log(f"  made {item['file']} ({item['duration']}s)")
                     save_state(state)
                     break
-            if progressed:
+            if progressed or state.pop("_ai_busy", False):
                 break
         if not progressed:
             break
