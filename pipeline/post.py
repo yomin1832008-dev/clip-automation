@@ -131,6 +131,22 @@ def publish_reel(video: Path, caption: str, *, video_url: str = "", cover_url: s
     return _publish(cid, token, ig_user)
 
 
+def push_alert(title: str, message: str, click: str = "") -> None:
+    """Instant phone notification through ntfy.sh (free, no account).
+    Set the NTFY_TOPIC secret and subscribe to that topic in the ntfy app."""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic:
+        return
+    headers = {"Title": title, "Priority": "urgent", "Tags": "rotating_light"}
+    if click:
+        headers["Click"] = click
+    try:
+        requests.post(f"https://ntfy.sh/{topic}", data=message.encode("utf-8"),
+                      headers=headers, timeout=15)
+    except Exception as e:  # noqa: BLE001
+        log(f"push alert failed: {e}")
+
+
 def _drop_from_stock(state: dict, item: dict) -> None:
     state["stock"] = [s for s in state["stock"] if s["file"] != item["file"]]
     release_delete_asset(STOCK_RELEASE, item["file"])
@@ -186,9 +202,10 @@ def post_next() -> str:
             save_state(state)
             owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "")
             deadline = (datetime.now(timezone.utc).astimezone(at.tzinfo)
-                        + timedelta(minutes=30)).strftime("%I:%M %p")
+                        + timedelta(minutes=20)).strftime("%I:%M %p")
             body = (
-                f"@{owner} **Submit before {deadline}** (30-minute rule).\n\n"
+                f"@{owner} **Submit NOW, before {deadline}.** Content Rewards closes at 30 minutes "
+                f"after posting; the check itself can take a minute, so do not wait.\n\n"
                 f"### 1️⃣ Post link (copy this)\n{res['permalink']}\n\n"
                 f"### 2️⃣ Campaign (open, tap Submit, paste)\n"
                 f"{camp.get('campaign_url', '(no link saved)')}\n\n"
@@ -197,6 +214,8 @@ def post_next() -> str:
                 f"Source: {item['source_url']}\n\n**Caption used**\n\n```\n{item['caption']}\n```"
             )
             open_issue(f"📮 SUBMIT by {deadline}: {camp.get('name', camp['slug'])}", body, ["submit"])
+            push_alert(f"Submit by {deadline}", f"{res['permalink']}\n\nCampaign: "
+                       f"{camp.get('campaign_url', '')}", click=camp.get("campaign_url", ""))
             log(f"posted {res['permalink']}")
             return "posted"
 
