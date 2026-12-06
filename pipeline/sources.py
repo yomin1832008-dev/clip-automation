@@ -13,9 +13,9 @@ from .common import log, run
 YTDLP = ["yt-dlp", "--no-warnings", "--no-progress"]
 
 
-def twitch_clip_candidates(channel: str, limit: int = 30) -> list[dict]:
-    """Top clips of the last 7 days for a channel, most viewed first."""
-    url = f"https://www.twitch.tv/{channel}/clips?filter=clips&range=7d"
+def twitch_clip_candidates(channel: str, limit: int = 60) -> list[dict]:
+    """Top clips of the last 30 days for a channel, most viewed first."""
+    url = f"https://www.twitch.tv/{channel}/clips?filter=clips&range=30d"
     try:
         out = run(YTDLP + ["--flat-playlist", "-J", "--playlist-end", str(limit), url])
     except RuntimeError as e:
