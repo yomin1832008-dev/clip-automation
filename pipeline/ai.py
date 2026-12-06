@@ -93,7 +93,7 @@ def _gemini(prompt: str, key: str, model: str) -> str:
         for attempt in range(2):
             try:
                 r = requests.post(f"{GEMINI}/models/{name}:generateContent",
-                                  params={"key": key}, timeout=40, json=body)
+                                  params={"key": key}, timeout=25, json=body)
             except requests.RequestException as e:
                 last = f"{name}: {type(e).__name__}"
                 continue

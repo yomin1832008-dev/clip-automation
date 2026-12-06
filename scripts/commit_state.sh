@@ -12,7 +12,8 @@ if git diff --cached --quiet; then
 fi
 git commit -q -m "${1:-pipeline: update state}"
 for i in 1 2 3; do
-  if git pull -q --rebase && git push -q; then exit 0; fi
+  if git pull -q --rebase -X theirs && git push -q; then exit 0; fi
+  git rebase --abort 2>/dev/null || true
   sleep 5
 done
 echo "could not push state" >&2
