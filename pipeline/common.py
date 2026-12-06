@@ -120,6 +120,8 @@ def posting_day(cfg: dict, at: datetime) -> date:
 def can_post_now(cfg: dict, state: dict, at: datetime) -> tuple[bool, str]:
     if state.get("paused"):
         return False, "paused"
+    if cfg.get("mode") != "auto":
+        return True, "dry run: previews are not rate limited"
     if not in_posting_window(cfg, at):
         return False, "outside posting window"
     tz = at.tzinfo

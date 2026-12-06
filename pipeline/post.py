@@ -224,4 +224,7 @@ def post_next() -> str:
 
 if __name__ == "__main__":
     print(f"repo {repo()}")
-    post_next()
+    # Dry run: send every clip in stock so you can review them quickly.
+    for _ in range(10):
+        if post_next() != "previewed" or load_config().get("mode") == "auto":
+            break

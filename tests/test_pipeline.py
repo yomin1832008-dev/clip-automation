@@ -49,6 +49,7 @@ def test_limits():
     # dry-run previews don't count against auto mode
     st2 = {"posts": [], "previews": [_post(at(14), "dry_run")]}
     assert can_post_now(CFG, st2, at(14, 10))[0]
+    assert can_post_now({**CFG, "mode": "dry_run"}, st, at(9))[0]   # previews any time
     assert not can_post_now(CFG, {"paused": True}, at(14))[0]
 
 
