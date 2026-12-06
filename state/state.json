@@ -1,5 +1,5 @@
 {
-  "hook_index": 5,
+  "hook_index": 7,
   "paused": false,
   "posts": [],
   "previews": [
@@ -74,32 +74,48 @@
       "mode": "dry_run",
       "moment_id": "twitch-clip:2398032117",
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165259.mp4"
+    },
+    {
+      "at": "2026-12-06T17:06:13.116359+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-165745.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:3037980909",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165745.mp4"
+    },
+    {
+      "at": "2026-12-06T17:06:18.697455+00:00",
+      "campaign": "yugi-3000-pool",
+      "file": "yugi-3000-pool-20261206-165852.mp4",
+      "mode": "dry_run",
+      "moment_id": "twitch-clip:3774100182",
+      "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-165852.mp4"
     }
   ],
   "stock": [
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Yugi actually said this live\n\n\u201canother one y\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-165745.jpg",
-      "created": "2026-12-06T16:58:34.406409+00:00",
-      "duration": 35.06,
-      "file": "yugi-3000-pool-20261206-165745.mp4",
-      "hook": "Yugi actually said this live",
-      "moment_id": "twitch-clip:3037980909",
+      "caption": "This is why people watch Yugi\n\n\u201cOh my god, Japan. I could do that. I could talk about the story. I could be a model. In...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-170631.jpg",
+      "created": "2026-12-06T17:07:41.728037+00:00",
+      "duration": 56.51,
+      "file": "yugi-3000-pool-20261206-170631.mp4",
+      "hook": "This is why people watch Yugi",
+      "moment_id": "twitch-clip:3649285531",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/EncouragingHeartlessTrayPastaThat-4dqqF2cLcGgOS34I"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/EncouragingFitTomatoJebaited-TPpWGO-mreL4uWVl"
     },
     {
       "campaign": "yugi-3000-pool",
-      "caption": "Nobody was ready for this\n\n\u201cI got it. It's that. It's cool. It's beautiful. Okay. Okay. Oh my God. I got it. I got...\u201d\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-165852.jpg",
-      "created": "2026-12-06T17:00:05.057705+00:00",
-      "duration": 45.0,
-      "file": "yugi-3000-pool-20261206-165852.mp4",
-      "hook": "Nobody was ready for this",
-      "moment_id": "twitch-clip:3774100182",
+      "caption": "The ending got me\n\n\u201cinternet yeah the internet on your end it's cutting in and out a little so some of your...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-170748.jpg",
+      "created": "2026-12-06T17:08:22.627461+00:00",
+      "duration": 29.02,
+      "file": "yugi-3000-pool-20261206-170748.mp4",
+      "hook": "The ending got me",
+      "moment_id": "twitch-clip:460148010",
       "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/LittleFaithfulRhinocerosCoolCat-XtjR7lXbl2oPPQvP"
+      "source_url": "https://www.twitch.tv/yugi2x/clip/AverageMuddyWatercressHotPokket-Wiugc6KPHBKf1ezo"
     }
   ],
   "used_moments": [
@@ -112,6 +128,8 @@
     "twitch-clip:3743582586",
     "twitch-clip:823263586",
     "twitch-clip:208205576",
-    "twitch-clip:2398032117"
+    "twitch-clip:2398032117",
+    "twitch-clip:3037980909",
+    "twitch-clip:3774100182"
   ]
 }
