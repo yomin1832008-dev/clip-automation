@@ -3,7 +3,7 @@
 
 # dry_run: clips are made and sent to you as GitHub issues, nothing is posted.
 # auto:    clips are posted to Instagram and a "submit now" issue is opened.
-mode: dry_run
+mode: auto
 
 # Posting limits (keep these low for the first week).
 posts_per_day: 3
