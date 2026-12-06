@@ -10,6 +10,18 @@
       "hook": "Yugi went too far",
       "hour_local": 22,
       "media_id": "18031764239696539",
+      "metrics": {
+        "comments": 0,
+        "ig_reels_avg_watch_time": 60247,
+        "ig_reels_video_view_total_time": 60247,
+        "likes": 1,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "views": 3
+      },
+      "metrics_at": "2026-12-06T18:41:05.304079+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:4047253319",
       "permalink": "https://www.instagram.com/reel/DgnYRrZBE8j/"
