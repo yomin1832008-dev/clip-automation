@@ -2,7 +2,7 @@ name: hourly
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,37 * * * *"   # twice an hour: GitHub sometimes skips scheduled runs
   workflow_dispatch:
 
 permissions:
