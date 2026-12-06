@@ -157,10 +157,14 @@ def gh(*args: str, check: bool = True) -> str:
 
 
 def ensure_release(tag: str) -> None:
-    if run(["gh", "release", "view", tag, "--repo", repo()], check=False) == "":
-        run(["gh", "release", "create", tag, "--repo", repo(), "--title", tag,
-             "--notes", "Working storage for the clip pipeline. Do not delete.",
-             "--latest=false"], check=False)
+    r = subprocess.run(["gh", "api", f"repos/{repo()}/releases/tags/{tag}"],
+                       capture_output=True, text=True)
+    if r.returncode == 0:
+        return
+    run(["gh", "api", "-X", "POST", f"repos/{repo()}/releases",
+         "-f", f"tag_name={tag}", "-f", f"name={tag}",
+         "-f", "body=Working storage for the clip pipeline. Do not delete.",
+         "-f", "make_latest=false"])
 
 
 def release_upload(tag: str, path: Path) -> str:

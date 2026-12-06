@@ -24,9 +24,17 @@ def transcribe(media: Path, model_name: str) -> list[dict]:
         log(f"whisper not available ({e}); captions skipped")
         return []
     try:
+        import subprocess
+
+        import numpy as np
         if _model is None:
             _model = WhisperModel(model_name, device="cpu", compute_type="int8")
-        segs, _ = _model.transcribe(str(media), word_timestamps=True,
+        # Decode with ffmpeg ourselves: avoids PyAV version breakage.
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(media), "-ac", "1",
+                              "-ar", "16000", "-f", "s16le", "-"],
+                             capture_output=True, check=True).stdout
+        audio = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768.0
+        segs, _ = _model.transcribe(audio, word_timestamps=True,
                                     vad_filter=True, language="en")
         words = []
         for s in segs:
