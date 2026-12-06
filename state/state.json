@@ -145,53 +145,7 @@
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-170748.mp4"
     }
   ],
-  "stock": [
-    {
-      "ai_text": false,
-      "campaign": "yugi-3000-pool",
-      "caption": "The ending got me\n\n\u201cbro? What the fuck are you? What are you saying? Now now that's definitely an opener....\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "",
-      "cover": "yugi-3000-pool-20261206-185047.jpg",
-      "created": "2026-12-06T18:51:13.069796+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261206-185047.mp4",
-      "hook": "The ending got me",
-      "moment_id": "twitch-clip:3608856344",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/AliveCulturedPistachioDansGame-VYQf0Q3HNwUxscyI",
-      "teaser": true
-    },
-    {
-      "ai_text": false,
-      "campaign": "yugi-3000-pool",
-      "caption": "Yugi went too far\n\n\u201cNo, I mean, I'm not here. I'm a fighting man. I'm fighting man. Actually, I want you in...\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "",
-      "cover": "yugi-3000-pool-20261206-185823.jpg",
-      "created": "2026-12-06T18:58:50.496908+00:00",
-      "duration": 30.01,
-      "file": "yugi-3000-pool-20261206-185823.mp4",
-      "hook": "Yugi went too far",
-      "moment_id": "twitch-clip:852839915",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/FunnyVastGaurMau5-8Wvn-oYfQlJhySd_",
-      "teaser": false
-    },
-    {
-      "ai_text": false,
-      "campaign": "yugi-3000-pool",
-      "caption": "Yugi did NOT expect this\n\n\u201cMy streamer in my streamer university chill my streamer awards fit Costed $4 ,000 fucking...\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "",
-      "cover": "yugi-3000-pool-20261206-185905.jpg",
-      "created": "2026-12-06T18:59:32.805946+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261206-185905.mp4",
-      "hook": "Yugi did NOT expect this",
-      "moment_id": "twitch-clip:3588259489",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/SweetRoughDumplingsStoneLightning-Z93qg9UZV3T6MqEn",
-      "teaser": true
-    }
-  ],
+  "stock": [],
   "used_moments": [
     "twitch-clip:2103292711",
     "twitch-clip:2841675252",
