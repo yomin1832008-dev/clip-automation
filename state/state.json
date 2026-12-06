@@ -1,5 +1,5 @@
 {
-  "hook_index": 4,
+  "hook_index": 5,
   "paused": false,
   "posts": [],
   "previews": [
@@ -48,6 +48,18 @@
       "moment_id": "twitch-clip:914678986",
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/KawaiiOpenBarracudaDoritosChip-mszJ7yIET85B-ptl"
+    },
+    {
+      "campaign": "yugi-3000-pool",
+      "caption": "Nobody was ready for this\n\n\u201cGoodnight JT. J7. I know you don't like it when I wear tight jeans. So I got baggy jeans....\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "cover": "yugi-3000-pool-20261206-155614.jpg",
+      "created": "2026-12-06T15:57:03.412641+00:00",
+      "duration": 33.75,
+      "file": "yugi-3000-pool-20261206-155614.mp4",
+      "hook": "Nobody was ready for this",
+      "moment_id": "twitch-clip:2925904834",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/HorribleViscousAnisePunchTrees-AfSyBiQLsJO8imA-"
     }
   ],
   "used_moments": [
