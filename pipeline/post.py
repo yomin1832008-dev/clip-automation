@@ -210,7 +210,7 @@ def post_next() -> str:
             f"▶️ **Watch:** {url}\n\n"
             f"Campaign: `{camp['slug']}` · Length: {item['duration']}s · Hook: {item['hook']}\n"
             f"Source: {item['source_url']}\n\n**Caption**\n\n```\n{item['caption']}\n```\n\n"
-            f"If something looks off, comment here and tell Claude what to change. "
+            f"If something looks off, tell Claude in the chat what to change. "
             f"When the clips look right, set `mode: auto` in `config.yaml` "
             f"or comment `/mode auto` on any issue."
         )

@@ -14,7 +14,7 @@ def pick_hook(cfg: dict, state: dict, streamer: str) -> str:
     return hooks[i].replace("{streamer}", streamer or "they")
 
 
-def _snippet(text: str, limit: int = 140) -> str:
+def _snippet(text: str, limit: int = 90) -> str:
     text = re.sub(r"\s+", " ", text or "").strip()
     if len(text) <= limit:
         return text

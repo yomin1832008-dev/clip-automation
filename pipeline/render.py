@@ -103,7 +103,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             parts = []
             for m, x in enumerate(chunk):
                 t = _esc(x["w"]).upper()
-                parts.append("{\\c&H0000F0FF&\\fscx118\\fscy118\\t(0,90,\\fscx100\\fscy100)}"
+                parts.append("{\\c&H0000F0FF&\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}"
                              + t + "{\\c&H00FFFFFF&\\fscx100\\fscy100}" if m == k else t)
             lines.append(f"Dialogue: 0,{_ts(start)},{_ts(min(end, duration))},Cap,,0,0,0,,"
                          + " ".join(parts))
