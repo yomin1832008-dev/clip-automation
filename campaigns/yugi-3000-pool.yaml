@@ -1,0 +1,21 @@
+name: Yugi $3,000 Pool Campaign
+campaign_url: https://contentrewards.com/c/campaigns/ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d
+rules_url: https://reachclipping.com/Yugi
+status: active
+# Pool campaign: $3,000 split by views among clippers with 250K+ total views,
+# paid when the pool ends. No fixed CPM; 1.0 is only for ranking.
+pay_per_1k_views: 1.0
+deadline: 2027-01-04
+platforms: [instagram]
+sources:
+  - twitch: yugi2x
+streamer: Yugi
+required_hashtags: ["#Yugi2x"]
+required_mentions: []
+required_text: ""
+min_seconds: 12
+max_seconds: 45
+# Rules to respect (Reach): Yugi must be the main focus; no negative portrayal,
+# no rage-bait or drama framing, no logos, no AI-generated video, English
+# captions, no reposts or collab posts. One strike removes you from all Reach
+# campaigns.
