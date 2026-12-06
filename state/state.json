@@ -1,5 +1,5 @@
 {
-  "hook_index": 5,
+  "hook_index": 7,
   "paused": false,
   "posts": [
     {
@@ -133,7 +133,38 @@
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-170748.mp4"
     }
   ],
-  "stock": [],
+  "stock": [
+    {
+      "ai_text": false,
+      "campaign": "yugi-3000-pool",
+      "caption": "This is why people watch Yugi\n\n\u201cOkay, I know what to go. Okay. Okay. What the fuck I thought you know fucks in brown my...\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "",
+      "cover": "yugi-3000-pool-20261206-185005.jpg",
+      "created": "2026-12-06T18:50:37.104755+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-185005.mp4",
+      "hook": "This is why people watch Yugi",
+      "moment_id": "twitch-clip:174406327",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/PrettiestCarefulCockroachDoubleRainbow-UHW3ANuFGkdVME9Q",
+      "teaser": true
+    },
+    {
+      "ai_text": false,
+      "campaign": "yugi-3000-pool",
+      "caption": "The ending got me\n\n\u201cbro? What the fuck are you? What are you saying? Now now that's definitely an opener....\u201d\n\nTag someone who needs to see this\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "",
+      "cover": "yugi-3000-pool-20261206-185047.jpg",
+      "created": "2026-12-06T18:51:13.069796+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-185047.mp4",
+      "hook": "The ending got me",
+      "moment_id": "twitch-clip:3608856344",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/AliveCulturedPistachioDansGame-VYQf0Q3HNwUxscyI",
+      "teaser": true
+    }
+  ],
   "used_moments": [
     "twitch-clip:2103292711",
     "twitch-clip:2841675252",
@@ -155,6 +186,7 @@
     "twitch-clip:4047253319",
     "twitch-clip:1741331619",
     "twitch-clip:3363277374",
-    "twitch-clip:1546413780"
+    "twitch-clip:1546413780",
+    "twitch-clip:3674872930"
   ]
 }
