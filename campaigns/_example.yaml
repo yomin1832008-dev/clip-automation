@@ -1,0 +1,26 @@
+# Example campaign file. Files starting with "_" are ignored.
+# Real campaign files are written for you when you comment "approve"
+# on a campaign issue, or you can copy this file and edit it.
+
+name: Example Streamer Clipping
+campaign_url: https://contentrewards.com/c/campaign/EXAMPLE
+status: active            # active | paused | stopped
+pay_per_1k_views: 1.50    # USD, for your own ranking
+deadline: 2026-12-31      # no posts after this date
+
+platforms: [instagram]
+
+# Where clips may come from. Only these are ever used.
+#   twitch: channel name  -> the channel's top clips of the last 7 days
+#   url:    one video URL -> loudest moments in that video
+sources:
+  - twitch: examplestreamer
+
+streamer: examplestreamer     # shown in hooks and credit line
+
+required_hashtags: ["#ExampleStreamer"]
+required_mentions: ["@examplestreamer"]
+required_text: ""             # any sentence the brief asks for in the caption
+
+min_seconds: 12
+max_seconds: 45

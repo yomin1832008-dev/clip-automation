@@ -1,0 +1,38 @@
+name: New campaign
+description: Add a Content Rewards campaign. Comment "approve" on the issue to start it.
+title: "Campaign: "
+labels: ["campaign"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Copy these from the campaign page. Read the campaign rules first:
+        it must allow clips from the creator's streams, pay for Instagram Reels,
+        and not forbid scheduled posting. Then comment **approve** to start or **skip** to drop it.
+  - type: input
+    attributes: {label: Campaign link}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Campaign name}
+    validations: {required: true}
+  - type: input
+    attributes: {label: "Streamer (as credited)", description: "Name used in hooks and the credit line"}
+  - type: input
+    attributes: {label: "Pay per 1,000 views (USD)"}
+  - type: input
+    attributes: {label: "Deadline (YYYY-MM-DD)"}
+  - type: textarea
+    attributes:
+      label: Approved sources
+      description: "One per line: a Twitch channel name or link (top clips of the last 7 days are used), or a direct video link."
+    validations: {required: true}
+  - type: input
+    attributes: {label: Required hashtags, description: "Space separated, e.g. #Kai #KaiCenat"}
+  - type: input
+    attributes: {label: Required mentions, description: "Space separated, e.g. @kaicenat"}
+  - type: textarea
+    attributes: {label: Required caption text, description: "Any sentence the brief requires"}
+  - type: input
+    attributes: {label: Min seconds}
+  - type: input
+    attributes: {label: Max seconds}

@@ -1,0 +1,44 @@
+# Moment Heist clip pipeline: global settings.
+# Change values here and commit; the next hourly run picks them up.
+
+# dry_run: clips are made and sent to you as GitHub issues, nothing is posted.
+# auto:    clips are posted to Instagram and a "submit now" issue is opened.
+mode: dry_run
+
+# Posting limits (keep these low for the first week).
+posts_per_day: 3
+min_minutes_between_posts: 50
+
+# Only post while you are awake, because Content Rewards requires the
+# submission within 30 minutes of publishing (Clipper Terms 7.12).
+timezone: Asia/Karachi
+posting_window:
+  start: "13:00"
+  end: "01:00"      # may wrap past midnight
+
+# How many finished clips to keep ready.
+stock_target: 4
+# Max clips made per hourly run (keeps runs short).
+max_clips_per_run: 2
+
+# Clip shape.
+clip:
+  min_seconds: 12
+  max_seconds: 45
+  payoff_at_seconds: 11      # loudest moment lands about here
+  whisper_model: base.en     # tiny.en is faster, base.en is more accurate
+
+# Extra hashtags added after the campaign's required ones (keep it to 3).
+default_hashtags: ["#gaming", "#streamer", "#clips"]
+
+# Hook lines shown in the first 2.5 seconds. {streamer} is replaced.
+# Rotated so no two clips in a row share a hook.
+hooks:
+  - "{streamer} did NOT expect this"
+  - "Chat lost it when {streamer} did this"
+  - "Wait for it..."
+  - "{streamer} actually said this live"
+  - "Nobody was ready for this"
+  - "This is why people watch {streamer}"
+  - "The ending got me"
+  - "{streamer} went too far"
