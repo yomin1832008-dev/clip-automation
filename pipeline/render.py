@@ -88,13 +88,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines.append(f"Dialogue: 1,{_ts(0)},{_ts(min(HOOK_SECONDS, duration))},Hook,,0,0,0,,"
                      "{\\fscx70\\fscy70\\t(0,120,\\fscx100\\fscy100)\\c&H0000F0FF&}"
                      + _esc(hook.upper()))
-    # 1-3 words per card; the current word is yellow.
+    # 1-3 words per card; the current word is yellow. Build every card first,
+    # then make sure no two cards are ever on screen at the same time.
+    cards: list[tuple[float, float, str]] = []
     i = 0
     while i < len(words):
         chunk = words[i:i + 3]
-        # break early on a long pause
         for j in range(1, len(chunk)):
-            if chunk[j]["s"] - chunk[j - 1]["e"] > 0.6:
+            if chunk[j]["s"] - chunk[j - 1]["e"] > 0.6:   # break on a pause
                 chunk = chunk[:j]
                 break
         for k, w in enumerate(chunk):
@@ -102,12 +103,19 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             end = chunk[k + 1]["s"] if k + 1 < len(chunk) else w["e"] + 0.15
             parts = []
             for m, x in enumerate(chunk):
-                t = _esc(x["w"]).upper()
+                txt = _esc(x["w"]).upper()
                 parts.append("{\\c&H0000F0FF&\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}"
-                             + t + "{\\c&H00FFFFFF&\\fscx100\\fscy100}" if m == k else t)
-            lines.append(f"Dialogue: 0,{_ts(start)},{_ts(min(end, duration))},Cap,,0,0,0,,"
-                         + " ".join(parts))
+                             + txt + "{\\c&H00FFFFFF&\\fscx100\\fscy100}" if m == k else txt)
+            cards.append((start, end, " ".join(parts)))
         i += len(chunk)
+    cards.sort(key=lambda c: c[0])
+    for n, (start, end, text) in enumerate(cards):
+        if n + 1 < len(cards):
+            end = min(end, cards[n + 1][0])
+        end = min(end, duration)
+        if end - start < 0.04:
+            continue
+        lines.append(f"Dialogue: 0,{_ts(start)},{_ts(end)},Cap,,0,0,0,,{text}")
     return head + "\n".join(lines) + "\n"
 
 

@@ -44,32 +44,7 @@
       "preview_url": "https://github.com/yomin1832008-dev/clip-automation/releases/download/previews/yugi-3000-pool-20261206-155614.mp4"
     }
   ],
-  "stock": [
-    {
-      "campaign": "yugi-3000-pool",
-      "caption": "This is why people watch Yugi\n\n\u201cno, no, leave me I don't want whatever What the fuck does that mean? I want my red shit....\u201d\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-164319.jpg",
-      "created": "2026-12-06T16:43:44.489966+00:00",
-      "duration": 25.02,
-      "file": "yugi-3000-pool-20261206-164319.mp4",
-      "hook": "This is why people watch Yugi",
-      "moment_id": "twitch-clip:3743582586",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/JazzyGoodYakStinkyCheese-q7XBPYl57qr77HWg"
-    },
-    {
-      "campaign": "yugi-3000-pool",
-      "caption": "The ending got me\n\n\u201cthe GT6. And when he kicked, he could kick cars flying. Dude, he's definitely having too...\u201d\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "cover": "yugi-3000-pool-20261206-164351.jpg",
-      "created": "2026-12-06T16:44:13.050555+00:00",
-      "duration": 18.52,
-      "file": "yugi-3000-pool-20261206-164351.mp4",
-      "hook": "The ending got me",
-      "moment_id": "twitch-clip:823263586",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/SlickPlayfulArtichokeFUNgineer-e-vg6EJZrbEx41xn"
-    }
-  ],
+  "stock": [],
   "used_moments": [
     "twitch-clip:2103292711",
     "twitch-clip:2841675252",

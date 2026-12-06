@@ -140,3 +140,20 @@ def test_ass():
              {"w": "bro", "s": 2.0, "e": 2.3}]
     ass = build_ass(words, "Wait for it...", 10)
     assert "WAIT FOR IT" in ass and ass.count("Dialogue: 0") == 3
+
+
+def test_captions_never_overlap():
+    import re
+    # overlapping Whisper timings, across a chunk boundary
+    words = [{"w": "oh", "s": 0.0, "e": 0.5}, {"w": "i", "s": 0.4, "e": 0.6},
+             {"w": "gotta", "s": 0.55, "e": 0.9}, {"w": "go", "s": 0.85, "e": 1.2},
+             {"w": "now", "s": 1.1, "e": 1.4}]
+    ass = build_ass(words, "", 10)
+    spans = []
+    for line in ass.splitlines():
+        if line.startswith("Dialogue: 0"):
+            a, b = re.match(r"Dialogue: 0,([\d:.]+),([\d:.]+)", line).groups()
+            to_s = lambda x: sum(float(p) * m for p, m in zip(x.split(":"), (3600, 60, 1)))
+            spans.append((to_s(a), to_s(b)))
+    spans.sort()
+    assert all(spans[i][1] <= spans[i + 1][0] + 1e-6 for i in range(len(spans) - 1))
