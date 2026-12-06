@@ -7,6 +7,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 
 import requests
 
@@ -52,47 +53,58 @@ def _parse(text: str) -> dict | None:
 
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta"
-_gemini_model: str | None = None
+_gemini_models: list[str] | None = None
 
 
-def _pick_gemini_model(key: str) -> str | None:
-    """Newest text 'flash' model this key can use (model names change over time)."""
-    r = requests.get(f"{GEMINI}/models", params={"key": key, "pageSize": 200}, timeout=30)
-    r.raise_for_status()
-    names = []
-    for m in r.json().get("models", []):
-        name = m.get("name", "").split("/")[-1]
-        if ("generateContent" in (m.get("supportedGenerationMethods") or [])
-                and "flash" in name
-                and not any(x in name for x in ("lite", "image", "tts", "audio", "live",
-                                                "thinking", "exp", "preview", "8b"))):
-            names.append(name)
-    if not names:
-        return None
+def _gemini_candidates(key: str, preferred: str) -> list[str]:
+    """Usable text 'flash' models for this key, newest first, preferred model first."""
+    global _gemini_models
+    if _gemini_models is None:
+        names = []
+        try:
+            r = requests.get(f"{GEMINI}/models", params={"key": key, "pageSize": 200}, timeout=30)
+            r.raise_for_status()
+            for m in r.json().get("models", []):
+                name = m.get("name", "").split("/")[-1]
+                if ("generateContent" in (m.get("supportedGenerationMethods") or [])
+                        and "flash" in name
+                        and not any(x in name for x in ("lite", "image", "tts", "audio", "live",
+                                                        "thinking", "exp", "preview", "8b"))):
+                    names.append(name)
+        except Exception as e:  # noqa: BLE001
+            log(f"  could not list gemini models: {e}")
 
-    def ver(n: str) -> tuple:
-        nums = re.findall(r"\d+(?:\.\d+)?", n)
-        return tuple(float(x) for x in nums) or (0.0,)
-    names.sort(key=ver, reverse=True)
-    log(f"  gemini models available: {', '.join(names[:4])}")
-    return names[0]
+        def ver(n: str) -> tuple:
+            return tuple(float(x) for x in re.findall(r"\d+(?:\.\d+)?", n)) or (0.0,)
+        names.sort(key=ver, reverse=True)
+        if names:
+            log(f"  gemini models available: {', '.join(names[:4])}")
+        _gemini_models = names
+    out = [preferred] + [n for n in _gemini_models if n != preferred]
+    return out[:5]
 
 
 def _gemini(prompt: str, key: str, model: str) -> str:
-    global _gemini_model
+    """Try the preferred model, then newer/other flash models; retry busy ones once."""
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.8, "responseMimeType": "application/json"}}
-    for attempt in range(2):
-        use = _gemini_model or model
-        r = requests.post(f"{GEMINI}/models/{use}:generateContent",
-                          params={"key": key}, timeout=60, json=body)
-        if r.status_code == 404 and attempt == 0:
-            _gemini_model = _pick_gemini_model(key)
-            if _gemini_model:
+    last = ""
+    for name in _gemini_candidates(key, model):
+        for attempt in range(2):
+            try:
+                r = requests.post(f"{GEMINI}/models/{name}:generateContent",
+                                  params={"key": key}, timeout=40, json=body)
+            except requests.RequestException as e:
+                last = f"{name}: {type(e).__name__}"
                 continue
-        r.raise_for_status()
-        return r.json()["candidates"][0]["content"]["parts"][0]["text"]
-    raise RuntimeError("no usable Gemini model")
+            if r.status_code == 200:
+                return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            last = f"{name}: HTTP {r.status_code}"
+            if r.status_code in (429, 500, 503) and attempt == 0:
+                time.sleep(4)
+                continue
+            break   # 404 or other: try the next model
+    raise RuntimeError(f"no Gemini model answered ({last})")
 
 
 def _claude(prompt: str, key: str, model: str) -> str:

@@ -37,7 +37,7 @@ clip:
 # rotating hook list below is used.
 ai:
   enabled: true
-  gemini_model: gemini-2.5-flash
+  gemini_model: gemini-3.5-flash   # falls back to other flash models automatically
   claude_model: claude-haiku-5-5
 
 # Background music: a trending track Instagram licenses for API posts
