@@ -12,16 +12,16 @@
       "media_id": "18031764239696539",
       "metrics": {
         "comments": 0,
-        "ig_reels_avg_watch_time": 32968,
-        "ig_reels_video_view_total_time": 65937,
+        "ig_reels_avg_watch_time": 22275,
+        "ig_reels_video_view_total_time": 66826,
         "likes": 1,
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "views": 4
+        "views": 5
       },
-      "metrics_at": "2026-12-07T09:10:03.939461+00:00",
+      "metrics_at": "2026-12-07T20:44:35.353525+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:4047253319",
       "permalink": "https://www.instagram.com/reel/DgnYRrZBE8j/"
@@ -45,7 +45,7 @@
         "total_interactions": 0,
         "views": 138
       },
-      "metrics_at": "2026-12-07T09:10:04.367197+00:00",
+      "metrics_at": "2026-12-07T20:44:35.840706+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:174406327",
       "permalink": "https://www.instagram.com/reel/DgnjO4BP-o5/"
@@ -60,16 +60,16 @@
       "media_id": "17925406515510409",
       "metrics": {
         "comments": 0,
-        "ig_reels_avg_watch_time": 12396,
-        "ig_reels_video_view_total_time": 1599172,
+        "ig_reels_avg_watch_time": 12559,
+        "ig_reels_video_view_total_time": 1632722,
         "likes": 0,
-        "reach": 128,
+        "reach": 129,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "views": 159
+        "views": 162
       },
-      "metrics_at": "2026-12-07T09:10:05.411198+00:00",
+      "metrics_at": "2026-12-07T20:44:36.404360+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:852839915",
       "permalink": "https://www.instagram.com/reel/Dgnqjoexlx6/"
@@ -82,6 +82,18 @@
       "hook": "His Streamer Awards outfit cost $4,000",
       "hour_local": 23,
       "media_id": "18177932695397459",
+      "metrics": {
+        "comments": 0,
+        "ig_reels_avg_watch_time": 9791,
+        "ig_reels_video_view_total_time": 1155339,
+        "likes": 0,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 135
+      },
+      "metrics_at": "2026-12-07T20:44:36.896766+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:3588259489",
       "permalink": "https://www.instagram.com/reel/DgqDNwtzxq9/"
