@@ -1,6 +1,6 @@
 # Moment Heist stats
 
-Updated 2026-12-06 20:28 UTC
+Updated 2026-12-07 02:45 UTC
 
 ## What the numbers say
 
@@ -10,14 +10,14 @@ Updated 2026-12-06 20:28 UTC
 
 | Campaign | Posts | Views | Views/post | Est. earnings (USD) |
 |---|---|---|---|---|
-| yugi-3000-pool | 3 | 144 | 48 | 0.14 |
+| yugi-3000-pool | 3 | 300 | 100 | 0.30 |
 
 ## Every reel
 
 | Posted (PKT hour) | Hook | Length | Views | Reach | Watch % | Likes | Comments | Shares | Saves | Music | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 (1h) | Yugi wants Joe in his fight corner | 30.01s | 3 | 0 | - | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/Dgnqjoexlx6/ |
-| 2026-12-06 (23h) | This is why people watch Yugi | 29.2s | 138 | 119 | 34% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnjO4BP-o5/ |
+| 2026-12-06 (1h) | Yugi wants Joe in his fight corner | 30.01s | 159 | 128 | 41% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/Dgnqjoexlx6/ |
+| 2026-12-06 (23h) | This is why people watch Yugi | 29.2s | 138 | 120 | 34% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnjO4BP-o5/ |
 | 2026-12-06 (22h) | Yugi went too far | 28.0s | 3 | 0 | 100% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnYRrZBE8j/ |
 
-Stock ready: 1 · Paused: False
+Stock ready: 2 · Paused: False
