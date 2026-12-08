@@ -97,6 +97,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:3588259489",
       "permalink": "https://www.instagram.com/reel/DgqDNwtzxq9/"
+    },
+    {
+      "at": "2026-12-08T16:10:37.098209+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261206-215318.mp4",
+      "hook": "Someone warned Yugi about Adapt's dye",
+      "hour_local": 21,
+      "media_id": "17916638034578767",
+      "mode": "auto",
+      "moment_id": "twitch-clip:2569242175",
+      "permalink": "https://www.instagram.com/reel/DgsZu7KhbWI/"
     }
   ],
   "previews": [
@@ -209,21 +221,6 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "Someone warned Yugi about Adapt's dye\n\nYugi gets caught off guard during the Friendsgiving stream.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi hangs out during a Friendsgiving stream",
-      "cover": "yugi-3000-pool-20261206-215318.jpg",
-      "created": "2026-12-06T21:53:51.045952+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261206-215318.mp4",
-      "hook": "Someone warned Yugi about Adapt's dye",
-      "moment_id": "twitch-clip:2569242175",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/SassySourAniseDancingBanana--u0H6ywtSTWPlkQV",
-      "teaser": true
-    },
-    {
-      "ai_text": true,
-      "campaign": "yugi-3000-pool",
       "caption": "Yugi tries one last door push\n\nYugi takes one final push at the door before closing it.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "context": "Yugi tries pushing the door one last time",
       "cover": "yugi-3000-pool-20261207-024302.jpg",
@@ -265,6 +262,21 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/TenderLitigiousBottlePanicBasket-nEtaOOZF6d45YBWS",
       "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "Just one more car and he is\n\nYugi promises he will be done after taking just one more car.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi insists on taking just one more car",
+      "cover": "yugi-3000-pool-20261208-161131.jpg",
+      "created": "2026-12-08T16:12:10.027275+00:00",
+      "duration": 39.71,
+      "file": "yugi-3000-pool-20261208-161131.mp4",
+      "hook": "Just one more car and he is",
+      "moment_id": "twitch-clip:676807362",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/BoldFamousGarlicAMPTropPunch-nIorOHcaC-vuL0-A",
+      "teaser": true
     }
   ],
   "used_moments": [
@@ -300,6 +312,7 @@
     "twitch-clip:3323274014",
     "twitch-clip:2524979727",
     "twitch-clip:1752436236",
-    "twitch-clip:3588259489"
+    "twitch-clip:3588259489",
+    "twitch-clip:2569242175"
   ]
 }
