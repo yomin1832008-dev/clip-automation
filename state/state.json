@@ -21,7 +21,7 @@
         "total_interactions": 1,
         "views": 5
       },
-      "metrics_at": "2026-12-08T14:45:52.910678+00:00",
+      "metrics_at": "2026-12-08T20:30:06.429775+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:4047253319",
       "permalink": "https://www.instagram.com/reel/DgnYRrZBE8j/"
@@ -45,7 +45,7 @@
         "total_interactions": 0,
         "views": 138
       },
-      "metrics_at": "2026-12-08T14:45:53.470094+00:00",
+      "metrics_at": "2026-12-08T20:30:06.965531+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:174406327",
       "permalink": "https://www.instagram.com/reel/DgnjO4BP-o5/"
@@ -69,7 +69,7 @@
         "total_interactions": 0,
         "views": 162
       },
-      "metrics_at": "2026-12-08T14:45:54.058402+00:00",
+      "metrics_at": "2026-12-08T20:30:07.471888+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:852839915",
       "permalink": "https://www.instagram.com/reel/Dgnqjoexlx6/"
@@ -93,7 +93,7 @@
         "total_interactions": 0,
         "views": 135
       },
-      "metrics_at": "2026-12-08T14:45:54.834302+00:00",
+      "metrics_at": "2026-12-08T20:30:08.007153+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:3588259489",
       "permalink": "https://www.instagram.com/reel/DgqDNwtzxq9/"
@@ -106,6 +106,18 @@
       "hook": "Someone warned Yugi about Adapt's dye",
       "hour_local": 21,
       "media_id": "17916638034578767",
+      "metrics": {
+        "comments": 0,
+        "ig_reels_avg_watch_time": 10407,
+        "ig_reels_video_view_total_time": 1144846,
+        "likes": 0,
+        "reach": 109,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 133
+      },
+      "metrics_at": "2026-12-08T20:30:08.577841+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:2569242175",
       "permalink": "https://www.instagram.com/reel/DgsZu7KhbWI/"
@@ -118,6 +130,18 @@
       "hook": "Yugi tries one last door push",
       "hour_local": 22,
       "media_id": "17876177265646093",
+      "metrics": {
+        "comments": 0,
+        "ig_reels_avg_watch_time": 10898,
+        "ig_reels_video_view_total_time": 76289,
+        "likes": 0,
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 9
+      },
+      "metrics_at": "2026-12-08T20:30:09.081920+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:1249261124",
       "permalink": "https://www.instagram.com/reel/DgsjUywv4F_/"
@@ -130,6 +154,18 @@
       "hook": "Yugi clears up his Michael Jackson comment",
       "hour_local": 23,
       "media_id": "18140335778502416",
+      "metrics": {
+        "comments": 0,
+        "ig_reels_avg_watch_time": 8688,
+        "ig_reels_video_view_total_time": 920971,
+        "likes": 3,
+        "reach": 106,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "views": 120
+      },
+      "metrics_at": "2026-12-08T20:30:09.569910+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:4172607610",
       "permalink": "https://www.instagram.com/reel/Dgsp6CdzDqB/"
