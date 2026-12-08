@@ -1,11 +1,11 @@
 # Moment Heist stats
 
-Updated 2026-12-08 02:43 UTC
+Updated 2026-12-08 08:49 UTC
 
 ## What the numbers say
 
 - Not enough data yet: 3 reel(s) older than 24 h. Lessons start once there are at least 6.
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 33 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 39 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
