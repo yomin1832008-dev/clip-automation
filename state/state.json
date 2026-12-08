@@ -121,6 +121,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:1249261124",
       "permalink": "https://www.instagram.com/reel/DgsjUywv4F_/"
+    },
+    {
+      "at": "2026-12-08T18:31:58.690073+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 38.71,
+      "file": "yugi-3000-pool-20261207-024402.mp4",
+      "hook": "Yugi clears up his Michael Jackson comment",
+      "hour_local": 23,
+      "media_id": "18140335778502416",
+      "mode": "auto",
+      "moment_id": "twitch-clip:4172607610",
+      "permalink": "https://www.instagram.com/reel/Dgsp6CdzDqB/"
     }
   ],
   "previews": [
@@ -233,21 +245,6 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "Yugi clears up his Michael Jackson comment\n\nYugi quickly clarifies his statement after realizing how it sounded.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi explains what he really meant on stream",
-      "cover": "yugi-3000-pool-20261207-024402.jpg",
-      "created": "2026-12-07T02:44:42.447659+00:00",
-      "duration": 38.71,
-      "file": "yugi-3000-pool-20261207-024402.mp4",
-      "hook": "Yugi clears up his Michael Jackson comment",
-      "moment_id": "twitch-clip:4172607610",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/PreciousOpenBoarDerp-gTCcaS4JJPXcZx6x",
-      "teaser": true
-    },
-    {
-      "ai_text": true,
-      "campaign": "yugi-3000-pool",
       "caption": "Alright we finally got one\n\nYugi couldn't contain his reaction after they finally got one.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "context": "Yugi reacts after successfully getting one on stream",
       "cover": "yugi-3000-pool-20261207-181639.jpg",
@@ -326,6 +323,7 @@
     "twitch-clip:1752436236",
     "twitch-clip:3588259489",
     "twitch-clip:2569242175",
-    "twitch-clip:1249261124"
+    "twitch-clip:1249261124",
+    "twitch-clip:4172607610"
   ]
 }
