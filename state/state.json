@@ -169,6 +169,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:4172607610",
       "permalink": "https://www.instagram.com/reel/Dgsp6CdzDqB/"
+    },
+    {
+      "at": "2026-12-09T17:51:08.362791+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261207-181639.mp4",
+      "hook": "Alright we finally got one",
+      "hour_local": 22,
+      "media_id": "17889928062502681",
+      "mode": "auto",
+      "moment_id": "twitch-clip:948015685",
+      "permalink": "https://www.instagram.com/reel/DgvKCPNIkml/"
     }
   ],
   "previews": [
@@ -281,21 +293,6 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "Alright we finally got one\n\nYugi couldn't contain his reaction after they finally got one.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi reacts after successfully getting one on stream",
-      "cover": "yugi-3000-pool-20261207-181639.jpg",
-      "created": "2026-12-07T18:17:17.877260+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261207-181639.mp4",
-      "hook": "Alright we finally got one",
-      "moment_id": "twitch-clip:948015685",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/TenderLitigiousBottlePanicBasket-nEtaOOZF6d45YBWS",
-      "teaser": true
-    },
-    {
-      "ai_text": true,
-      "campaign": "yugi-3000-pool",
       "caption": "Just one more car and he is\n\nYugi promises he will be done after taking just one more car.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "context": "Yugi insists on taking just one more car",
       "cover": "yugi-3000-pool-20261208-161131.jpg",
@@ -337,6 +334,21 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/StrongStupidSalmonChefFrank-4zSbljVUfeXsH7FT",
       "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "All we have are hard drives\n\nYugi accepts that there is no plan left to get out alive.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi realizes there is no plan to survive",
+      "cover": "yugi-3000-pool-20261209-175238.jpg",
+      "created": "2026-12-09T17:53:07.833677+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261209-175238.mp4",
+      "hook": "All we have are hard drives",
+      "moment_id": "twitch-clip:549222514",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/OptimisticCrispyDragonflyFeelsBadMan-q8hYnIZSEry6Acrj",
+      "teaser": true
     }
   ],
   "used_moments": [
@@ -375,6 +387,7 @@
     "twitch-clip:3588259489",
     "twitch-clip:2569242175",
     "twitch-clip:1249261124",
-    "twitch-clip:4172607610"
+    "twitch-clip:4172607610",
+    "twitch-clip:948015685"
   ]
 }
