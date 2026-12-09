@@ -322,6 +322,21 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/CrepuscularWrongDragonfruitBleedPurple-1qa5bmlT9wn6nYVb",
       "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "How do you broil mac and cheese\n\nYugi needs help figuring out how to broil the mac and cheese.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi struggles to broil mac and cheese",
+      "cover": "yugi-3000-pool-20261209-035632.jpg",
+      "created": "2026-12-09T03:57:05.648148+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261209-035632.mp4",
+      "hook": "How do you broil mac and cheese",
+      "moment_id": "twitch-clip:1522746315",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/StrongStupidSalmonChefFrank-4zSbljVUfeXsH7FT",
+      "teaser": true
     }
   ],
   "used_moments": [
