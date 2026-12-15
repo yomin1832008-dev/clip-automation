@@ -1,10 +1,10 @@
 # Moment Heist stats
 
-Updated 2026-12-14 16:21 UTC
+Updated 2026-12-15 14:48 UTC
 
 ## What the numbers say
 
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 191 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 213 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
