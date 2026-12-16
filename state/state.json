@@ -217,6 +217,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:676807362",
       "permalink": "https://www.instagram.com/reel/Dg-eWHSBXMU/"
+    },
+    {
+      "at": "2026-12-16T18:54:09.255400+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261208-173551.mp4",
+      "hook": "Wait, you are not eating water",
+      "hour_local": 23,
+      "media_id": "18421220461080278",
+      "mode": "auto",
+      "moment_id": "twitch-clip:410311129",
+      "permalink": "https://www.instagram.com/reel/DhBSzZFRq6z/"
     }
   ],
   "previews": [
@@ -329,21 +341,6 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "Wait, you are not eating water\n\nYugi reminds everyone that you do not actually eat water.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi jokes about drinking water on stream",
-      "cover": "yugi-3000-pool-20261208-173551.jpg",
-      "created": "2026-12-08T17:36:21.391530+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261208-173551.mp4",
-      "hook": "Wait, you are not eating water",
-      "moment_id": "twitch-clip:410311129",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/CrepuscularWrongDragonfruitBleedPurple-1qa5bmlT9wn6nYVb",
-      "teaser": true
-    },
-    {
-      "ai_text": true,
-      "campaign": "yugi-3000-pool",
       "caption": "How do you broil mac and cheese\n\nYugi needs help figuring out how to broil the mac and cheese.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "context": "Yugi struggles to broil mac and cheese",
       "cover": "yugi-3000-pool-20261209-035632.jpg",
@@ -369,6 +366,36 @@
       "moment_id": "twitch-clip:549222514",
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/OptimisticCrispyDragonflyFeelsBadMan-q8hYnIZSEry6Acrj",
+      "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "Should Yugi take a lap right now?\n\nYugi briefly considers taking a lap before deciding against it.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi decides if he needs to take a lap",
+      "cover": "yugi-3000-pool-20261216-185513.jpg",
+      "created": "2026-12-16T18:55:33.333080+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261216-185513.mp4",
+      "hook": "Should Yugi take a lap right now?",
+      "moment_id": "twitch-clip:115528808",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/QuaintFairOilBrokeBack-9LWorU-zOfj8VMTp",
+      "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "He was 200 feet away\n\nStanding 200 feet away is definitely keeping a safe distance.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi hears about someone 200 feet away",
+      "cover": "yugi-3000-pool-20261216-185615.jpg",
+      "created": "2026-12-16T18:56:40.125612+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261216-185615.mp4",
+      "hook": "He was 200 feet away",
+      "moment_id": "twitch-clip:4003099963",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/EntertainingMoldySlothJonCarnage--Uv1oZxYxPcyljac",
       "teaser": true
     }
   ],
@@ -413,6 +440,7 @@
     "twitch-clip:676807362",
     "twitch-clip:3632999250",
     "twitch-clip:1015830738",
-    "twitch-clip:3324531215"
+    "twitch-clip:3324531215",
+    "twitch-clip:410311129"
   ]
 }
