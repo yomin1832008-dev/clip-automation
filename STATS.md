@@ -1,21 +1,22 @@
 # Moment Heist stats
 
-Updated 2026-12-15 14:48 UTC
+Updated 2026-12-16 08:59 UTC
 
 ## What the numbers say
 
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 213 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 232 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
 | Campaign | Posts | Views | Views/post | Est. earnings (USD) |
 |---|---|---|---|---|
-| yugi-3000-pool | 8 | 1,060 | 132 | 1.06 |
+| yugi-3000-pool | 9 | 1,176 | 130 | 1.18 |
 
 ## Every reel
 
 | Posted (PKT hour) | Hook | Length | Views | Reach | Watch % | Likes | Comments | Shares | Saves | Music | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 (21h) | Just one more car and he is | 39.71s | 116 | 106 | 25% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/Dg-eWHSBXMU/ |
 | 2026-12-09 (22h) | Alright we finally got one | 29.2s | 141 | 134 | 23% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgvKCPNIkml/ |
 | 2026-12-08 (23h) | Yugi clears up his Michael Jackson comment | 38.71s | 122 | 109 | 23% | 3 | 0 | 0 | 0 | no | https://www.instagram.com/reel/Dgsp6CdzDqB/ |
 | 2026-12-08 (22h) | Yugi tries one last door push | 29.2s | 224 | 162 | 52% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgsjUywv4F_/ |
@@ -25,4 +26,4 @@ Updated 2026-12-15 14:48 UTC
 | 2026-12-06 (23h) | This is why people watch Yugi | 29.2s | 138 | 120 | 34% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnjO4BP-o5/ |
 | 2026-12-06 (22h) | Yugi went too far | 28.0s | 5 | 2 | 80% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnYRrZBE8j/ |
 
-Stock ready: 4 · Paused: False
+Stock ready: 3 · Paused: False
