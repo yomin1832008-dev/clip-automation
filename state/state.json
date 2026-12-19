@@ -289,6 +289,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:549222514",
       "permalink": "https://www.instagram.com/reel/DhGnSfvhpJZ/"
+    },
+    {
+      "at": "2026-12-19T15:51:42.442063+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261216-185513.mp4",
+      "hook": "Should Yugi take a lap right now?",
+      "hour_local": 20,
+      "media_id": "18105034106402116",
+      "mode": "auto",
+      "moment_id": "twitch-clip:115528808",
+      "permalink": "https://www.instagram.com/reel/DhIsUEwBBsd/"
     }
   ],
   "previews": [
@@ -401,21 +413,6 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "Should Yugi take a lap right now?\n\nYugi briefly considers taking a lap before deciding against it.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi decides if he needs to take a lap",
-      "cover": "yugi-3000-pool-20261216-185513.jpg",
-      "created": "2026-12-16T18:55:33.333080+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261216-185513.mp4",
-      "hook": "Should Yugi take a lap right now?",
-      "moment_id": "twitch-clip:115528808",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/QuaintFairOilBrokeBack-9LWorU-zOfj8VMTp",
-      "teaser": true
-    },
-    {
-      "ai_text": true,
-      "campaign": "yugi-3000-pool",
       "caption": "He was 200 feet away\n\nStanding 200 feet away is definitely keeping a safe distance.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "context": "Yugi hears about someone 200 feet away",
       "cover": "yugi-3000-pool-20261216-185615.jpg",
@@ -457,6 +454,21 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/BeautifulSpikyGarlicFeelsBadMan-9Z_8XWr8QeO0QDza",
       "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "Yugi confirms no more group videos\n\nYugi opens up about what is happening with the group and future videos.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi discusses the future of the group videos",
+      "cover": "yugi-3000-pool-20261219-155314.jpg",
+      "created": "2026-12-19T15:53:52.051732+00:00",
+      "duration": 60.0,
+      "file": "yugi-3000-pool-20261219-155314.mp4",
+      "hook": "Yugi confirms no more group videos",
+      "moment_id": "twitch-clip:122993617",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/TalentedGrotesqueLapwingKappa-gdW8H88YFql92vjr",
+      "teaser": false
     }
   ],
   "used_moments": [
@@ -504,6 +516,7 @@
     "twitch-clip:410311129",
     "twitch-clip:1522746315",
     "twitch-clip:549222514",
-    "twitch-clip:3550222800"
+    "twitch-clip:3550222800",
+    "twitch-clip:115528808"
   ]
 }
