@@ -427,6 +427,36 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/EntertainingMoldySlothJonCarnage--Uv1oZxYxPcyljac",
       "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "His messy answer was actually right\n\nYugi knew his messy answer was going to be right all along.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi correctly predicts his messy answer on stream",
+      "cover": "yugi-3000-pool-20261219-045947.jpg",
+      "created": "2026-12-19T05:00:16.740153+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261219-045947.mp4",
+      "hook": "His messy answer was actually right",
+      "moment_id": "twitch-clip:862413373",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/FaithfulArtsyLocustAMPEnergyCherry-BIcDVPtWK-YKoyK5",
+      "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "He instantly switched from grill to salad\n\nHe caught his slip up right away and switched straight to salad.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi catches his mistake about the grill",
+      "cover": "yugi-3000-pool-20261219-050140.jpg",
+      "created": "2026-12-19T05:02:04.018592+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261219-050140.mp4",
+      "hook": "He instantly switched from grill to salad",
+      "moment_id": "twitch-clip:1494552748",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/BeautifulSpikyGarlicFeelsBadMan-9Z_8XWr8QeO0QDza",
+      "teaser": true
     }
   ],
   "used_moments": [
