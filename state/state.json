@@ -21,7 +21,7 @@
         "total_interactions": 1,
         "views": 5
       },
-      "metrics_at": "2026-12-19T13:34:23.137405+00:00",
+      "metrics_at": "2026-12-19T17:53:49.626410+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:4047253319",
       "permalink": "https://www.instagram.com/reel/DgnYRrZBE8j/"
@@ -45,7 +45,7 @@
         "total_interactions": 0,
         "views": 138
       },
-      "metrics_at": "2026-12-19T13:34:23.612277+00:00",
+      "metrics_at": "2026-12-19T17:53:50.174983+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:174406327",
       "permalink": "https://www.instagram.com/reel/DgnjO4BP-o5/"
@@ -69,7 +69,7 @@
         "total_interactions": 0,
         "views": 162
       },
-      "metrics_at": "2026-12-19T13:34:24.308790+00:00",
+      "metrics_at": "2026-12-19T17:53:50.648132+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:852839915",
       "permalink": "https://www.instagram.com/reel/Dgnqjoexlx6/"
@@ -93,7 +93,7 @@
         "total_interactions": 0,
         "views": 135
       },
-      "metrics_at": "2026-12-19T13:34:24.898447+00:00",
+      "metrics_at": "2026-12-19T17:53:50.994573+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:3588259489",
       "permalink": "https://www.instagram.com/reel/DgqDNwtzxq9/"
@@ -117,7 +117,7 @@
         "total_interactions": 0,
         "views": 133
       },
-      "metrics_at": "2026-12-19T13:34:25.578904+00:00",
+      "metrics_at": "2026-12-19T17:53:51.417762+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:2569242175",
       "permalink": "https://www.instagram.com/reel/DgsZu7KhbWI/"
@@ -141,7 +141,7 @@
         "total_interactions": 0,
         "views": 224
       },
-      "metrics_at": "2026-12-19T13:34:26.394198+00:00",
+      "metrics_at": "2026-12-19T17:53:51.851945+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:1249261124",
       "permalink": "https://www.instagram.com/reel/DgsjUywv4F_/"
@@ -165,7 +165,7 @@
         "total_interactions": 3,
         "views": 122
       },
-      "metrics_at": "2026-12-19T13:34:26.917983+00:00",
+      "metrics_at": "2026-12-19T17:53:52.390979+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:4172607610",
       "permalink": "https://www.instagram.com/reel/Dgsp6CdzDqB/"
@@ -189,7 +189,7 @@
         "total_interactions": 0,
         "views": 141
       },
-      "metrics_at": "2026-12-19T13:34:27.633259+00:00",
+      "metrics_at": "2026-12-19T17:53:52.837907+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:948015685",
       "permalink": "https://www.instagram.com/reel/DgvKCPNIkml/"
@@ -213,7 +213,7 @@
         "total_interactions": 0,
         "views": 116
       },
-      "metrics_at": "2026-12-19T13:34:28.591811+00:00",
+      "metrics_at": "2026-12-19T17:53:53.266264+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:676807362",
       "permalink": "https://www.instagram.com/reel/Dg-eWHSBXMU/"
@@ -237,7 +237,7 @@
         "total_interactions": 0,
         "views": 109
       },
-      "metrics_at": "2026-12-19T13:34:29.126746+00:00",
+      "metrics_at": "2026-12-19T17:53:53.675760+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:410311129",
       "permalink": "https://www.instagram.com/reel/DhBSzZFRq6z/"
@@ -261,7 +261,7 @@
         "total_interactions": 1,
         "views": 138
       },
-      "metrics_at": "2026-12-19T13:34:29.746289+00:00",
+      "metrics_at": "2026-12-19T17:53:54.059045+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:1522746315",
       "permalink": "https://www.instagram.com/reel/DhGGm7wt_e3/"
@@ -285,7 +285,7 @@
         "total_interactions": 0,
         "views": 121
       },
-      "metrics_at": "2026-12-19T13:34:30.293047+00:00",
+      "metrics_at": "2026-12-19T17:53:54.609458+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:549222514",
       "permalink": "https://www.instagram.com/reel/DhGnSfvhpJZ/"
@@ -298,6 +298,18 @@
       "hook": "Should Yugi take a lap right now?",
       "hour_local": 20,
       "media_id": "18105034106402116",
+      "metrics": {
+        "comments": 0,
+        "ig_reels_avg_watch_time": 8263,
+        "ig_reels_video_view_total_time": 859411,
+        "likes": 0,
+        "reach": 104,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 115
+      },
+      "metrics_at": "2026-12-19T17:53:55.153734+00:00",
       "mode": "auto",
       "moment_id": "twitch-clip:115528808",
       "permalink": "https://www.instagram.com/reel/DhIsUEwBBsd/"

@@ -1,21 +1,22 @@
 # Moment Heist stats
 
-Updated 2026-12-19 13:34 UTC
+Updated 2026-12-19 17:53 UTC
 
 ## What the numbers say
 
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 308 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 313 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
 | Campaign | Posts | Views | Views/post | Est. earnings (USD) |
 |---|---|---|---|---|
-| yugi-3000-pool | 12 | 1,544 | 128 | 1.54 |
+| yugi-3000-pool | 13 | 1,659 | 127 | 1.66 |
 
 ## Every reel
 
 | Posted (PKT hour) | Hook | Length | Views | Reach | Watch % | Likes | Comments | Shares | Saves | Music | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 (20h) | Should Yugi take a lap right now? | 29.2s | 115 | 104 | 28% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhIsUEwBBsd/ |
 | 2026-12-18 (1h) | All we have are hard drives | 29.2s | 121 | 112 | 31% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhGnSfvhpJZ/ |
 | 2026-12-18 (20h) | How do you broil mac and cheese | 29.2s | 138 | 132 | 22% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhGGm7wt_e3/ |
 | 2026-12-16 (23h) | Wait, you are not eating water | 29.2s | 109 | 102 | 21% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhBSzZFRq6z/ |
