@@ -1,11 +1,11 @@
 # Moment Heist stats
 
-Updated 2026-12-20 13:45 UTC
+Updated 2026-12-20 22:48 UTC
 
 ## What the numbers say
 
 - **Engagement:** under 2% of viewers like, comment, share or save. Test stronger comment prompts and more surprising moments.
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 332 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 341 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
