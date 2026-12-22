@@ -313,6 +313,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:115528808",
       "permalink": "https://www.instagram.com/reel/DhIsUEwBBsd/"
+    },
+    {
+      "at": "2026-12-22T14:56:25.781510+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261216-185615.mp4",
+      "hook": "He was 200 feet away",
+      "hour_local": 19,
+      "media_id": "18018658907761953",
+      "mode": "auto",
+      "moment_id": "twitch-clip:4003099963",
+      "permalink": "https://www.instagram.com/reel/DhQUXpfhCKk/"
     }
   ],
   "previews": [
@@ -425,21 +437,6 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "He was 200 feet away\n\nStanding 200 feet away is definitely keeping a safe distance.\n\nRate this 1-10 \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi hears about someone 200 feet away",
-      "cover": "yugi-3000-pool-20261216-185615.jpg",
-      "created": "2026-12-16T18:56:40.125612+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261216-185615.mp4",
-      "hook": "He was 200 feet away",
-      "moment_id": "twitch-clip:4003099963",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/EntertainingMoldySlothJonCarnage--Uv1oZxYxPcyljac",
-      "teaser": true
-    },
-    {
-      "ai_text": true,
-      "campaign": "yugi-3000-pool",
       "caption": "His messy answer was actually right\n\nYugi knew his messy answer was going to be right all along.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "context": "Yugi correctly predicts his messy answer on stream",
       "cover": "yugi-3000-pool-20261219-045947.jpg",
@@ -529,6 +526,10 @@
     "twitch-clip:1522746315",
     "twitch-clip:549222514",
     "twitch-clip:3550222800",
-    "twitch-clip:115528808"
+    "twitch-clip:115528808",
+    "twitch-clip:4003099963",
+    "twitch-clip:556034206",
+    "twitch-clip:3166594112",
+    "twitch-clip:939299424"
   ]
 }
