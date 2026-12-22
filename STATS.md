@@ -1,22 +1,23 @@
 # Moment Heist stats
 
-Updated 2026-12-22 07:56 UTC
+Updated 2026-12-22 20:00 UTC
 
 ## What the numbers say
 
 - **Engagement:** under 2% of viewers like, comment, share or save. Test stronger comment prompts and more surprising moments.
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 375 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 387 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
 | Campaign | Posts | Views | Views/post | Est. earnings (USD) |
 |---|---|---|---|---|
-| yugi-3000-pool | 13 | 1,659 | 127 | 1.66 |
+| yugi-3000-pool | 14 | 1,659 | 118 | 1.66 |
 
 ## Every reel
 
 | Posted (PKT hour) | Hook | Length | Views | Reach | Watch % | Likes | Comments | Shares | Saves | Music | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 (19h) | He was 200 feet away | 29.2s | 0 | 0 | - | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhQUXpfhCKk/ |
 | 2026-12-19 (20h) | Should Yugi take a lap right now? | 29.2s | 115 | 104 | 28% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhIsUEwBBsd/ |
 | 2026-12-18 (1h) | All we have are hard drives | 29.2s | 121 | 112 | 31% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhGnSfvhpJZ/ |
 | 2026-12-18 (20h) | How do you broil mac and cheese | 29.2s | 138 | 132 | 22% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhGGm7wt_e3/ |
@@ -31,4 +32,4 @@ Updated 2026-12-22 07:56 UTC
 | 2026-12-06 (23h) | This is why people watch Yugi | 29.2s | 138 | 120 | 34% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnjO4BP-o5/ |
 | 2026-12-06 (22h) | Yugi went too far | 28.0s | 5 | 2 | 80% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnYRrZBE8j/ |
 
-Stock ready: 4 · Paused: False
+Stock ready: 3 · Paused: False
