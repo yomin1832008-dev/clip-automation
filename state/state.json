@@ -490,6 +490,21 @@
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/TalentedGrotesqueLapwingKappa-gdW8H88YFql92vjr",
       "teaser": false
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "Three two one, you got it!\n\nYugi brings the positive energy with a hyped countdown for the stream.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi counts down and cheers them on",
+      "cover": "yugi-3000-pool-20261222-205008.jpg",
+      "created": "2026-12-22T20:50:33.917303+00:00",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261222-205008.mp4",
+      "hook": "Three two one, you got it!",
+      "moment_id": "twitch-clip:1685804786",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/FitRespectfulAlligatorPunchTrees-pcFQhcIB56w8mGdx",
+      "teaser": true
     }
   ],
   "used_moments": [
