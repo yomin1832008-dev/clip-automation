@@ -1,11 +1,11 @@
 # Moment Heist stats
 
-Updated 2026-12-22 20:00 UTC
+Updated 2026-12-23 07:50 UTC
 
 ## What the numbers say
 
 - **Engagement:** under 2% of viewers like, comment, share or save. Test stronger comment prompts and more surprising moments.
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 387 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 398 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
@@ -32,4 +32,4 @@ Updated 2026-12-22 20:00 UTC
 | 2026-12-06 (23h) | This is why people watch Yugi | 29.2s | 138 | 120 | 34% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnjO4BP-o5/ |
 | 2026-12-06 (22h) | Yugi went too far | 28.0s | 5 | 2 | 80% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DgnYRrZBE8j/ |
 
-Stock ready: 3 · Paused: False
+Stock ready: 4 · Paused: False
