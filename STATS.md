@@ -1,11 +1,12 @@
 # Moment Heist stats
 
-Updated 2026-12-23 07:50 UTC
+Updated 2026-12-23 19:42 UTC
 
 ## What the numbers say
 
+- **Posting time (PKT):** `23-01:30` averages 131 views vs 84 for `19-21`. Use more of `23-01:30`.
 - **Engagement:** under 2% of viewers like, comment, share or save. Test stronger comment prompts and more surprising moments.
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 398 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 410 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
