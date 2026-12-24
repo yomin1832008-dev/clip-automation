@@ -1,24 +1,24 @@
 # Moment Heist stats
 
-Updated 2026-12-24 19:39 UTC
+Updated 2026-12-24 23:47 UTC
 
 ## What the numbers say
 
 - **Posting time (PKT):** `23-01:30` averages 131 views vs 84 for `19-21`. Use more of `23-01:30`.
 - **Engagement:** under 2% of viewers like, comment, share or save. Test stronger comment prompts and more surprising moments.
-- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 434 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
+- **Low reach:** https://www.instagram.com/reel/DgnYRrZBE8j/ has 5 views after 438 h. New accounts start slow; if most reels stay this low after 2 weeks, change hooks and moments before posting more.
 
 ## Campaigns
 
 | Campaign | Posts | Views | Views/post | Est. earnings (USD) |
 |---|---|---|---|---|
-| yugi-3000-pool | 15 | 1,785 | 119 | 1.78 |
+| yugi-3000-pool | 15 | 1,786 | 119 | 1.79 |
 
 ## Every reel
 
 | Posted (PKT hour) | Hook | Length | Views | Reach | Watch % | Likes | Comments | Shares | Saves | Music | Link |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 (21h) | His messy answer was actually right | 29.2s | 126 | 115 | 36% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhVoGE3q6uv/ |
+| 2026-12-24 (21h) | His messy answer was actually right | 29.2s | 127 | 116 | 35% | 1 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhVoGE3q6uv/ |
 | 2026-12-22 (19h) | He was 200 feet away | 29.2s | 0 | 0 | - | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhQUXpfhCKk/ |
 | 2026-12-19 (20h) | Should Yugi take a lap right now? | 29.2s | 115 | 104 | 28% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhIsUEwBBsd/ |
 | 2026-12-18 (1h) | All we have are hard drives | 29.2s | 121 | 112 | 31% | 0 | 0 | 0 | 0 | no | https://www.instagram.com/reel/DhGnSfvhpJZ/ |
