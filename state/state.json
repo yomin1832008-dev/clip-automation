@@ -337,6 +337,18 @@
       "mode": "auto",
       "moment_id": "twitch-clip:4003099963",
       "permalink": "https://www.instagram.com/reel/DhQUXpfhCKk/"
+    },
+    {
+      "at": "2026-12-24T16:24:59.910010+00:00",
+      "campaign": "yugi-3000-pool",
+      "duration": 29.2,
+      "file": "yugi-3000-pool-20261219-045947.mp4",
+      "hook": "His messy answer was actually right",
+      "hour_local": 21,
+      "media_id": "18141917410654180",
+      "mode": "auto",
+      "moment_id": "twitch-clip:862413373",
+      "permalink": "https://www.instagram.com/reel/DhVoGE3q6uv/"
     }
   ],
   "previews": [
@@ -449,21 +461,6 @@
     {
       "ai_text": true,
       "campaign": "yugi-3000-pool",
-      "caption": "His messy answer was actually right\n\nYugi knew his messy answer was going to be right all along.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
-      "context": "Yugi correctly predicts his messy answer on stream",
-      "cover": "yugi-3000-pool-20261219-045947.jpg",
-      "created": "2026-12-19T05:00:16.740153+00:00",
-      "duration": 29.2,
-      "file": "yugi-3000-pool-20261219-045947.mp4",
-      "hook": "His messy answer was actually right",
-      "moment_id": "twitch-clip:862413373",
-      "source": "twitch:yugi2x",
-      "source_url": "https://www.twitch.tv/yugi2x/clip/FaithfulArtsyLocustAMPEnergyCherry-BIcDVPtWK-YKoyK5",
-      "teaser": true
-    },
-    {
-      "ai_text": true,
-      "campaign": "yugi-3000-pool",
       "caption": "He instantly switched from grill to salad\n\nHe caught his slip up right away and switched straight to salad.\n\nWas this a W or an L? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
       "context": "Yugi catches his mistake about the grill",
       "cover": "yugi-3000-pool-20261219-050140.jpg",
@@ -504,6 +501,21 @@
       "moment_id": "twitch-clip:1685804786",
       "source": "twitch:yugi2x",
       "source_url": "https://www.twitch.tv/yugi2x/clip/FitRespectfulAlligatorPunchTrees-pcFQhcIB56w8mGdx",
+      "teaser": true
+    },
+    {
+      "ai_text": true,
+      "campaign": "yugi-3000-pool",
+      "caption": "Textor is way heavier than expected\n\nTextor really showed how heavy he is while navigating that mini step.\n\nWould you have done the same? \ud83d\udc47\n\nCredit: Yugi (live on Twitch)\n\n#Yugi2x #gaming #streamer #clips",
+      "context": "Yugi tries to guide Textor down a step",
+      "cover": "yugi-3000-pool-20261224-162638.jpg",
+      "created": "2026-12-24T16:27:32.675530+00:00",
+      "duration": 44.67,
+      "file": "yugi-3000-pool-20261224-162638.mp4",
+      "hook": "Textor is way heavier than expected",
+      "moment_id": "twitch-clip:2625916073",
+      "source": "twitch:yugi2x",
+      "source_url": "https://www.twitch.tv/yugi2x/clip/FlaccidAstuteDonkeyKappaWealth-eG7XPpYkdiWhVxek",
       "teaser": true
     }
   ],
@@ -557,6 +569,8 @@
     "twitch-clip:4003099963",
     "twitch-clip:556034206",
     "twitch-clip:3166594112",
-    "twitch-clip:939299424"
+    "twitch-clip:939299424",
+    "twitch-clip:862413373",
+    "twitch-clip:1208536103"
   ]
 }
